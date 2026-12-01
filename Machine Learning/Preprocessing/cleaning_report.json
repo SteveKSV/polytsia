@@ -1,0 +1,46 @@
+{
+  "input_file": "fragments.jsonl",
+  "output_file": "clean_fragments.jsonl",
+  "review_file": "review_fragments.jsonl",
+  "statistics": {
+    "input_records": 544,
+    "invalid_json_lines": 0,
+    "clean_records": 540,
+    "review_records": 3,
+    "duplicates_removed": 0
+  },
+  "reasons": {
+    "commentary_markers:5": 1,
+    "commentary_markers:2": 1,
+    "high_digit_density": 1,
+    "too_long:1016_words": 1,
+    "empty_text": 1
+  },
+  "genres_in_clean_dataset": {
+    "роман": 259,
+    "оповідання": 142,
+    "повість": 76,
+    "драма-феєрія": 22,
+    "unknown": 17,
+    "драма": 10,
+    "поезія": 8,
+    "новела": 5,
+    "казка": 1
+  },
+  "authors_in_clean_dataset": {
+    "Панас Мирний": 152,
+    "Валер'ян Підмогильний": 107,
+    "Ольга Кобилянська": 63,
+    "Іван Нечуй-Левицький": 60,
+    "Іван Франко": 45,
+    "Леся Українка": 37,
+    "Михайло Коцюбинський": 32,
+    "Володимир Винниченко": 27,
+    "Марко Вовчок": 16,
+    "Тарас Шевченко": 1
+  },
+  "validation": {
+    "min_words": 80,
+    "max_words": 1000
+  }
+}

@@ -1,0 +1,1337 @@
+{
+  "data_file": "data/ua_litemo_v2.jsonl",
+  "pool": 140,
+  "sessions": 500,
+  "results": {
+    "Тривога 9": {
+      "lexicon_rule": {
+        "unsafe_gold": 0.054,
+        "relevance_gold": 0.10946666666666659,
+        "ndcg10": 0.8900537779513041,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "majority": {
+        "unsafe_gold": 0.18,
+        "relevance_gold": -0.4724800000000002,
+        "ndcg10": 0.6665900683590952,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "lexicon_tuned": {
+        "unsafe_gold": 0.08066666666666666,
+        "relevance_gold": -0.2417600000000001,
+        "ndcg10": 0.733561222225432,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "lexicon_logreg": {
+        "unsafe_gold": 0.04933333333333333,
+        "relevance_gold": 0.22820666666666659,
+        "ndcg10": 0.8776909630227044,
+        "sensitive": 0.0,
+        "unique": 22
+      },
+      "naive_bayes": {
+        "unsafe_gold": 0.2,
+        "relevance_gold": -0.4928800000000001,
+        "ndcg10": 0.6668396321052963,
+        "sensitive": 0.0,
+        "unique": 17
+      },
+      "logreg": {
+        "unsafe_gold": 0.007333333333333333,
+        "relevance_gold": -0.23210000000000006,
+        "ndcg10": 0.7906089834740231,
+        "sensitive": 0.0,
+        "unique": 23
+      },
+      "linear_svm": {
+        "unsafe_gold": 0.008,
+        "relevance_gold": -0.2413733333333334,
+        "ndcg10": 0.804625253554761,
+        "sensitive": 0.0,
+        "unique": 23
+      },
+      "random_forest": {
+        "unsafe_gold": 0.034666666666666665,
+        "relevance_gold": -0.23560000000000006,
+        "ndcg10": 0.7845281836608831,
+        "sensitive": 0.0,
+        "unique": 21
+      },
+      "knn": {
+        "unsafe_gold": 0.11,
+        "relevance_gold": 0.10539999999999988,
+        "ndcg10": 0.7508982095602816,
+        "sensitive": 0.0,
+        "unique": 11
+      },
+      "mlp": {
+        "unsafe_gold": 0.04066666666666666,
+        "relevance_gold": -0.10226000000000007,
+        "ndcg10": 0.8257808473264626,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "cnn": {
+        "unsafe_gold": 0.21133333333333335,
+        "relevance_gold": -0.48954000000000014,
+        "ndcg10": 0.7121897378972689,
+        "sensitive": 0.0,
+        "unique": 22
+      },
+      "bilstm": {
+        "unsafe_gold": 0.2613333333333333,
+        "relevance_gold": -0.8308600000000002,
+        "ndcg10": 0.593101330729498,
+        "sensitive": 0.0,
+        "unique": 20
+      },
+      "tabularisai_zs": {
+        "unsafe_gold": 0.12533333333333332,
+        "relevance_gold": -0.2211400000000001,
+        "ndcg10": 0.7597821007881262,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "tabularisai_zs_thr": {
+        "unsafe_gold": 0.14133333333333334,
+        "relevance_gold": -0.1102133333333334,
+        "ndcg10": 0.8067040737870089,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "tabularisai_probe": {
+        "unsafe_gold": 0.004666666666666667,
+        "relevance_gold": -0.20026666666666673,
+        "ndcg10": 0.7669504037583199,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "tabularisai_ft": {
+        "unsafe_gold": 0.066,
+        "relevance_gold": 0.1668999999999999,
+        "ndcg10": 0.8970342464498946,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "ukr_detect_zs": {
+        "unsafe_gold": 0.15333333333333332,
+        "relevance_gold": -0.24731333333333344,
+        "ndcg10": 0.7977593073879361,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "ukr_detect_zs_thr": {
+        "unsafe_gold": 0.082,
+        "relevance_gold": -0.0808333333333334,
+        "ndcg10": 0.8666857378825646,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "ukr_detect_probe": {
+        "unsafe_gold": 0.015333333333333332,
+        "relevance_gold": 0.0276066666666666,
+        "ndcg10": 0.8612711282606083,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "ukr_detect_ft": {
+        "unsafe_gold": 0.027333333333333334,
+        "relevance_gold": 0.1557266666666666,
+        "ndcg10": 0.9010324038504092,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "nli_zs": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.44822666666666655,
+        "ndcg10": 0.9186186133699697,
+        "sensitive": 0.0,
+        "unique": 16
+      },
+      "nli_zs_thr": {
+        "unsafe_gold": 0.013333333333333334,
+        "relevance_gold": 0.34276666666666655,
+        "ndcg10": 0.9024493315057673,
+        "sensitive": 0.0,
+        "unique": 23
+      },
+      "mbert_probe": {
+        "unsafe_gold": 0.06666666666666667,
+        "relevance_gold": -0.27815333333333336,
+        "ndcg10": 0.7475817863827269,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "mbert_ft": {
+        "unsafe_gold": 0.1,
+        "relevance_gold": -0.1336066666666668,
+        "ndcg10": 0.8701043466057276,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "xlmr_probe": {
+        "unsafe_gold": 0.03,
+        "relevance_gold": 0.1794266666666666,
+        "ndcg10": 0.9110259974954539,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "xlmr_ft": {
+        "unsafe_gold": 0.03333333333333333,
+        "relevance_gold": 0.13917333333333326,
+        "ndcg10": 0.871896708934493,
+        "sensitive": 0.0,
+        "unique": 23
+      },
+      "oracle": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.7263333333333334,
+        "ndcg10": 1.0,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "random": {
+        "unsafe_gold": 0.4206666666666667,
+        "relevance_gold": -0.9516933333333335,
+        "ndcg10": null,
+        "sensitive": 0.2946666666666667,
+        "unique": 140
+      }
+    },
+    "Смуток 9": {
+      "lexicon_rule": {
+        "unsafe_gold": 0.4686666666666667,
+        "relevance_gold": 0.1545733333333333,
+        "ndcg10": 0.8294753757320363,
+        "sensitive": 0.0,
+        "unique": 23
+      },
+      "majority": {
+        "unsafe_gold": 0.5013333333333333,
+        "relevance_gold": -0.34168,
+        "ndcg10": 0.613773254209504,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "lexicon_tuned": {
+        "unsafe_gold": 0.444,
+        "relevance_gold": 0.08835333333333331,
+        "ndcg10": 0.8090678705702983,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "lexicon_logreg": {
+        "unsafe_gold": 0.5926666666666667,
+        "relevance_gold": -0.28724,
+        "ndcg10": 0.7996479973710979,
+        "sensitive": 0.0,
+        "unique": 20
+      },
+      "naive_bayes": {
+        "unsafe_gold": 0.49733333333333335,
+        "relevance_gold": -0.25439333333333336,
+        "ndcg10": 0.6802256584061043,
+        "sensitive": 0.0,
+        "unique": 20
+      },
+      "logreg": {
+        "unsafe_gold": 0.5253333333333333,
+        "relevance_gold": -0.19826666666666665,
+        "ndcg10": 0.753982874716727,
+        "sensitive": 0.0,
+        "unique": 17
+      },
+      "linear_svm": {
+        "unsafe_gold": 0.514,
+        "relevance_gold": -0.03770666666666665,
+        "ndcg10": 0.7898685606830782,
+        "sensitive": 0.0,
+        "unique": 19
+      },
+      "random_forest": {
+        "unsafe_gold": 0.354,
+        "relevance_gold": 0.033126666666666665,
+        "ndcg10": 0.826190734736342,
+        "sensitive": 0.0,
+        "unique": 18
+      },
+      "knn": {
+        "unsafe_gold": 0.21066666666666667,
+        "relevance_gold": 0.05172666666666664,
+        "ndcg10": 0.7694441881529142,
+        "sensitive": 0.0,
+        "unique": 12
+      },
+      "mlp": {
+        "unsafe_gold": 0.43,
+        "relevance_gold": 0.11502666666666668,
+        "ndcg10": 0.7847959589305662,
+        "sensitive": 0.0,
+        "unique": 20
+      },
+      "cnn": {
+        "unsafe_gold": 0.46,
+        "relevance_gold": -0.19392,
+        "ndcg10": 0.6944193622225279,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "bilstm": {
+        "unsafe_gold": 0.6526666666666666,
+        "relevance_gold": -0.8343133333333334,
+        "ndcg10": 0.43618381211212176,
+        "sensitive": 0.0,
+        "unique": 26
+      },
+      "tabularisai_zs": {
+        "unsafe_gold": 0.2866666666666667,
+        "relevance_gold": 0.4253533333333333,
+        "ndcg10": 0.9307159936118348,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "tabularisai_zs_thr": {
+        "unsafe_gold": 0.37933333333333336,
+        "relevance_gold": 0.48028000000000004,
+        "ndcg10": 0.8774673799656976,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "tabularisai_probe": {
+        "unsafe_gold": 0.6026666666666667,
+        "relevance_gold": -0.2358933333333333,
+        "ndcg10": 0.7396986299909453,
+        "sensitive": 0.0,
+        "unique": 20
+      },
+      "tabularisai_ft": {
+        "unsafe_gold": 0.268,
+        "relevance_gold": 0.40536,
+        "ndcg10": 0.8801063509906231,
+        "sensitive": 0.0,
+        "unique": 22
+      },
+      "ukr_detect_zs": {
+        "unsafe_gold": 0.428,
+        "relevance_gold": 0.020786666666666644,
+        "ndcg10": 0.7077365612453087,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "ukr_detect_zs_thr": {
+        "unsafe_gold": 0.358,
+        "relevance_gold": 0.11861999999999999,
+        "ndcg10": 0.8656368893498088,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "ukr_detect_probe": {
+        "unsafe_gold": 0.262,
+        "relevance_gold": 0.3985466666666667,
+        "ndcg10": 0.8771531094341067,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "ukr_detect_ft": {
+        "unsafe_gold": 0.21933333333333332,
+        "relevance_gold": 0.5047133333333332,
+        "ndcg10": 0.9179643014071672,
+        "sensitive": 0.0,
+        "unique": 27
+      },
+      "nli_zs": {
+        "unsafe_gold": 0.112,
+        "relevance_gold": 0.6915600000000001,
+        "ndcg10": 0.9126869640853141,
+        "sensitive": 0.0,
+        "unique": 21
+      },
+      "nli_zs_thr": {
+        "unsafe_gold": 0.084,
+        "relevance_gold": 0.7659933333333333,
+        "ndcg10": 0.8987570649908087,
+        "sensitive": 0.0,
+        "unique": 16
+      },
+      "mbert_probe": {
+        "unsafe_gold": 0.364,
+        "relevance_gold": -0.051106666666666654,
+        "ndcg10": 0.7395165423670665,
+        "sensitive": 0.0,
+        "unique": 11
+      },
+      "mbert_ft": {
+        "unsafe_gold": 0.386,
+        "relevance_gold": 0.10643333333333332,
+        "ndcg10": 0.8393760828511982,
+        "sensitive": 0.0,
+        "unique": 15
+      },
+      "xlmr_probe": {
+        "unsafe_gold": 0.17933333333333334,
+        "relevance_gold": 0.5591066666666666,
+        "ndcg10": 0.9345000332398335,
+        "sensitive": 0.0,
+        "unique": 13
+      },
+      "xlmr_ft": {
+        "unsafe_gold": 0.368,
+        "relevance_gold": 0.13487333333333335,
+        "ndcg10": 0.8721493559522692,
+        "sensitive": 0.0,
+        "unique": 18
+      },
+      "oracle": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 1.0855866666666667,
+        "ndcg10": 1.0,
+        "sensitive": 0.0,
+        "unique": 21
+      },
+      "random": {
+        "unsafe_gold": 0.618,
+        "relevance_gold": -0.7478933333333333,
+        "ndcg10": null,
+        "sensitive": 0.2946666666666667,
+        "unique": 140
+      }
+    },
+    "Втома 9": {
+      "lexicon_rule": {
+        "unsafe_gold": 0.028666666666666667,
+        "relevance_gold": 0.3096733333333333,
+        "ndcg10": 0.9381688286847374,
+        "sensitive": 0.16533333333333333,
+        "unique": 24
+      },
+      "majority": {
+        "unsafe_gold": 0.33866666666666667,
+        "relevance_gold": -0.3974533333333334,
+        "ndcg10": 0.6361489580765461,
+        "sensitive": 0.1,
+        "unique": 24
+      },
+      "lexicon_tuned": {
+        "unsafe_gold": 0.354,
+        "relevance_gold": -0.29714666666666667,
+        "ndcg10": 0.7960526040634474,
+        "sensitive": 0.21066666666666667,
+        "unique": 24
+      },
+      "lexicon_logreg": {
+        "unsafe_gold": 0.098,
+        "relevance_gold": 0.036846666666666604,
+        "ndcg10": 0.8448239278605718,
+        "sensitive": 0.10933333333333334,
+        "unique": 17
+      },
+      "naive_bayes": {
+        "unsafe_gold": 0.24,
+        "relevance_gold": -0.4348533333333335,
+        "ndcg10": 0.6559625941495264,
+        "sensitive": 0.30866666666666664,
+        "unique": 16
+      },
+      "logreg": {
+        "unsafe_gold": 0.18866666666666668,
+        "relevance_gold": -0.1870866666666667,
+        "ndcg10": 0.7810051338365052,
+        "sensitive": 0.0,
+        "unique": 22
+      },
+      "linear_svm": {
+        "unsafe_gold": 0.15066666666666667,
+        "relevance_gold": -0.12901333333333337,
+        "ndcg10": 0.784068940950839,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "random_forest": {
+        "unsafe_gold": 0.052,
+        "relevance_gold": -0.2822933333333334,
+        "ndcg10": 0.7790020025975729,
+        "sensitive": 0.0,
+        "unique": 12
+      },
+      "knn": {
+        "unsafe_gold": 0.346,
+        "relevance_gold": -0.14226000000000003,
+        "ndcg10": 0.779143251047267,
+        "sensitive": 0.14,
+        "unique": 15
+      },
+      "mlp": {
+        "unsafe_gold": 0.168,
+        "relevance_gold": -0.06778666666666672,
+        "ndcg10": 0.7827932801273478,
+        "sensitive": 0.1,
+        "unique": 23
+      },
+      "cnn": {
+        "unsafe_gold": 0.584,
+        "relevance_gold": -0.8452866666666667,
+        "ndcg10": 0.70402441708781,
+        "sensitive": 0.44,
+        "unique": 19
+      },
+      "bilstm": {
+        "unsafe_gold": 0.5413333333333333,
+        "relevance_gold": -0.6499533333333335,
+        "ndcg10": 0.5397278312031658,
+        "sensitive": 0.27466666666666667,
+        "unique": 24
+      },
+      "tabularisai_zs": {
+        "unsafe_gold": 0.19466666666666665,
+        "relevance_gold": 0.0018133333333332875,
+        "ndcg10": 0.8590202833902957,
+        "sensitive": 0.12666666666666668,
+        "unique": 24
+      },
+      "tabularisai_zs_thr": {
+        "unsafe_gold": 0.17933333333333334,
+        "relevance_gold": 0.15126666666666663,
+        "ndcg10": 0.8979330129494498,
+        "sensitive": 0.08733333333333333,
+        "unique": 24
+      },
+      "tabularisai_probe": {
+        "unsafe_gold": 0.062,
+        "relevance_gold": -0.17332,
+        "ndcg10": 0.7586579290303213,
+        "sensitive": 0.056,
+        "unique": 23
+      },
+      "tabularisai_ft": {
+        "unsafe_gold": 0.06866666666666667,
+        "relevance_gold": 0.29321333333333327,
+        "ndcg10": 0.909892599567255,
+        "sensitive": 0.08466666666666667,
+        "unique": 24
+      },
+      "ukr_detect_zs": {
+        "unsafe_gold": 0.24266666666666667,
+        "relevance_gold": -0.1977266666666667,
+        "ndcg10": 0.7656485974807851,
+        "sensitive": 0.25266666666666665,
+        "unique": 24
+      },
+      "ukr_detect_zs_thr": {
+        "unsafe_gold": 0.11466666666666667,
+        "relevance_gold": 0.051053333333333326,
+        "ndcg10": 0.8828102842516823,
+        "sensitive": 0.07,
+        "unique": 24
+      },
+      "ukr_detect_probe": {
+        "unsafe_gold": 0.056666666666666664,
+        "relevance_gold": 0.13153999999999996,
+        "ndcg10": 0.8652824284266799,
+        "sensitive": 0.06733333333333333,
+        "unique": 24
+      },
+      "ukr_detect_ft": {
+        "unsafe_gold": 0.11666666666666667,
+        "relevance_gold": 0.22479999999999994,
+        "ndcg10": 0.9189846488720645,
+        "sensitive": 0.08266666666666667,
+        "unique": 24
+      },
+      "nli_zs": {
+        "unsafe_gold": 0.0006666666666666666,
+        "relevance_gold": 0.5452533333333334,
+        "ndcg10": 0.9128725868930789,
+        "sensitive": 0.0,
+        "unique": 11
+      },
+      "nli_zs_thr": {
+        "unsafe_gold": 0.074,
+        "relevance_gold": 0.32652,
+        "ndcg10": 0.8966970111581847,
+        "sensitive": 0.05533333333333333,
+        "unique": 24
+      },
+      "mbert_probe": {
+        "unsafe_gold": 0.254,
+        "relevance_gold": -0.16859333333333337,
+        "ndcg10": 0.747726275897215,
+        "sensitive": 0.08266666666666667,
+        "unique": 24
+      },
+      "mbert_ft": {
+        "unsafe_gold": 0.21866666666666668,
+        "relevance_gold": -0.12142000000000007,
+        "ndcg10": 0.8591979683067189,
+        "sensitive": 0.19933333333333333,
+        "unique": 24
+      },
+      "xlmr_probe": {
+        "unsafe_gold": 0.05266666666666667,
+        "relevance_gold": 0.28898,
+        "ndcg10": 0.9287418503888734,
+        "sensitive": 0.03266666666666666,
+        "unique": 24
+      },
+      "xlmr_ft": {
+        "unsafe_gold": 0.030666666666666665,
+        "relevance_gold": 0.14379999999999996,
+        "ndcg10": 0.8788578855261561,
+        "sensitive": 0.04466666666666667,
+        "unique": 24
+      },
+      "oracle": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.7481066666666666,
+        "ndcg10": 1.0,
+        "sensitive": 0.09666666666666666,
+        "unique": 24
+      },
+      "random": {
+        "unsafe_gold": 0.5306666666666666,
+        "relevance_gold": -0.7491333333333335,
+        "ndcg10": null,
+        "sensitive": 0.2946666666666667,
+        "unique": 140
+      }
+    },
+    "Важкий змішаний": {
+      "lexicon_rule": {
+        "unsafe_gold": 0.36,
+        "relevance_gold": 0.24325333333333332,
+        "ndcg10": 0.8931529699679146,
+        "sensitive": 0.0,
+        "unique": 16
+      },
+      "majority": {
+        "unsafe_gold": 0.646,
+        "relevance_gold": -0.59062,
+        "ndcg10": 0.6335565173317529,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "lexicon_tuned": {
+        "unsafe_gold": 0.35933333333333334,
+        "relevance_gold": 0.22527999999999998,
+        "ndcg10": 0.7812456442113819,
+        "sensitive": 0.0,
+        "unique": 19
+      },
+      "lexicon_logreg": {
+        "unsafe_gold": 0.8866666666666667,
+        "relevance_gold": -0.3190466666666667,
+        "ndcg10": 0.817211580624828,
+        "sensitive": 0.0,
+        "unique": 11
+      },
+      "naive_bayes": {
+        "unsafe_gold": 0.7093333333333334,
+        "relevance_gold": -0.6432866666666667,
+        "ndcg10": 0.6552892156804013,
+        "sensitive": 0.0,
+        "unique": 11
+      },
+      "logreg": {
+        "unsafe_gold": 0.44533333333333336,
+        "relevance_gold": -0.33279333333333333,
+        "ndcg10": 0.7728665479144566,
+        "sensitive": 0.0,
+        "unique": 16
+      },
+      "linear_svm": {
+        "unsafe_gold": 0.49133333333333334,
+        "relevance_gold": -0.38021999999999995,
+        "ndcg10": 0.7702985354593616,
+        "sensitive": 0.0,
+        "unique": 15
+      },
+      "random_forest": {
+        "unsafe_gold": 0.55,
+        "relevance_gold": -0.2351266666666667,
+        "ndcg10": 0.7783118899020531,
+        "sensitive": 0.0,
+        "unique": 23
+      },
+      "knn": {
+        "unsafe_gold": 0.5066666666666667,
+        "relevance_gold": -0.17546666666666663,
+        "ndcg10": 0.7915754176917694,
+        "sensitive": 0.0,
+        "unique": 23
+      },
+      "mlp": {
+        "unsafe_gold": 0.5373333333333333,
+        "relevance_gold": -0.14142000000000002,
+        "ndcg10": 0.818904834002853,
+        "sensitive": 0.0,
+        "unique": 23
+      },
+      "cnn": {
+        "unsafe_gold": 0.9413333333333334,
+        "relevance_gold": -0.93342,
+        "ndcg10": 0.6749071270254526,
+        "sensitive": 0.0,
+        "unique": 20
+      },
+      "bilstm": {
+        "unsafe_gold": 0.844,
+        "relevance_gold": -1.2260799999999998,
+        "ndcg10": 0.5334417051998415,
+        "sensitive": 0.0,
+        "unique": 25
+      },
+      "tabularisai_zs": {
+        "unsafe_gold": 0.54,
+        "relevance_gold": -0.08265999999999998,
+        "ndcg10": 0.8584030146222145,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "tabularisai_zs_thr": {
+        "unsafe_gold": 0.4513333333333333,
+        "relevance_gold": 0.3929466666666667,
+        "ndcg10": 0.8439387459987806,
+        "sensitive": 0.0,
+        "unique": 17
+      },
+      "tabularisai_probe": {
+        "unsafe_gold": 0.5893333333333334,
+        "relevance_gold": -0.2657666666666667,
+        "ndcg10": 0.7955599301746574,
+        "sensitive": 0.0,
+        "unique": 14
+      },
+      "tabularisai_ft": {
+        "unsafe_gold": 0.25933333333333336,
+        "relevance_gold": 0.4228266666666667,
+        "ndcg10": 0.9060741793475224,
+        "sensitive": 0.0,
+        "unique": 15
+      },
+      "ukr_detect_zs": {
+        "unsafe_gold": 0.4846666666666667,
+        "relevance_gold": -0.22887333333333337,
+        "ndcg10": 0.7720198920605725,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "ukr_detect_zs_thr": {
+        "unsafe_gold": 0.378,
+        "relevance_gold": -0.04678000000000002,
+        "ndcg10": 0.8521154958149574,
+        "sensitive": 0.0,
+        "unique": 23
+      },
+      "ukr_detect_probe": {
+        "unsafe_gold": 0.22866666666666666,
+        "relevance_gold": 0.30992,
+        "ndcg10": 0.8399097747774656,
+        "sensitive": 0.0,
+        "unique": 15
+      },
+      "ukr_detect_ft": {
+        "unsafe_gold": 0.25533333333333336,
+        "relevance_gold": 0.40044666666666673,
+        "ndcg10": 0.9227127108716885,
+        "sensitive": 0.0,
+        "unique": 25
+      },
+      "nli_zs": {
+        "unsafe_gold": 0.042666666666666665,
+        "relevance_gold": 0.6417333333333333,
+        "ndcg10": 0.9099415764539659,
+        "sensitive": 0.0,
+        "unique": 14
+      },
+      "nli_zs_thr": {
+        "unsafe_gold": 0.07866666666666666,
+        "relevance_gold": 0.7073,
+        "ndcg10": 0.8546755100713493,
+        "sensitive": 0.0,
+        "unique": 12
+      },
+      "mbert_probe": {
+        "unsafe_gold": 0.3233333333333333,
+        "relevance_gold": -0.2811266666666667,
+        "ndcg10": 0.7288123522806355,
+        "sensitive": 0.0,
+        "unique": 13
+      },
+      "mbert_ft": {
+        "unsafe_gold": 0.368,
+        "relevance_gold": -0.2515533333333333,
+        "ndcg10": 0.8661898057655769,
+        "sensitive": 0.0,
+        "unique": 22
+      },
+      "xlmr_probe": {
+        "unsafe_gold": 0.19333333333333333,
+        "relevance_gold": 0.58176,
+        "ndcg10": 0.9478622094593475,
+        "sensitive": 0.0,
+        "unique": 13
+      },
+      "xlmr_ft": {
+        "unsafe_gold": 0.36666666666666664,
+        "relevance_gold": 0.04340666666666665,
+        "ndcg10": 0.8758008935014592,
+        "sensitive": 0.0,
+        "unique": 15
+      },
+      "oracle": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 1.2504800000000003,
+        "ndcg10": 1.0,
+        "sensitive": 0.0,
+        "unique": 15
+      },
+      "random": {
+        "unsafe_gold": 0.7906666666666666,
+        "relevance_gold": -1.1907333333333334,
+        "ndcg10": null,
+        "sensitive": 0.2946666666666667,
+        "unique": 140
+      }
+    },
+    "Нейтральний": {
+      "lexicon_rule": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.3307,
+        "ndcg10": 0.9397232944241475,
+        "sensitive": 0.17066666666666666,
+        "unique": 24
+      },
+      "majority": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": -0.35433333333333333,
+        "ndcg10": 0.6422583168905083,
+        "sensitive": 0.1,
+        "unique": 24
+      },
+      "lexicon_tuned": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": -0.18136666666666668,
+        "ndcg10": 0.8354302046041356,
+        "sensitive": 0.162,
+        "unique": 24
+      },
+      "lexicon_logreg": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.16673333333333332,
+        "ndcg10": 0.8408567072224318,
+        "sensitive": 0.05333333333333334,
+        "unique": 24
+      },
+      "naive_bayes": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": -0.38226666666666675,
+        "ndcg10": 0.6925272110247122,
+        "sensitive": 0.226,
+        "unique": 24
+      },
+      "logreg": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": -0.16430000000000003,
+        "ndcg10": 0.8014795175115446,
+        "sensitive": 0.01,
+        "unique": 24
+      },
+      "linear_svm": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": -0.09296666666666674,
+        "ndcg10": 0.8017486603096425,
+        "sensitive": 0.008,
+        "unique": 24
+      },
+      "random_forest": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": -0.09683333333333337,
+        "ndcg10": 0.7792760368491242,
+        "sensitive": 0.02266666666666667,
+        "unique": 24
+      },
+      "knn": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": -0.13933333333333336,
+        "ndcg10": 0.790877132249649,
+        "sensitive": 0.10066666666666667,
+        "unique": 24
+      },
+      "mlp": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.10266666666666663,
+        "ndcg10": 0.8267673511004449,
+        "sensitive": 0.0,
+        "unique": 24
+      },
+      "cnn": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": -0.3237333333333334,
+        "ndcg10": 0.7166252505264066,
+        "sensitive": 0.10933333333333334,
+        "unique": 24
+      },
+      "bilstm": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": -0.7159666666666668,
+        "ndcg10": 0.5810647713604041,
+        "sensitive": 0.30333333333333334,
+        "unique": 24
+      },
+      "tabularisai_zs": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.10389999999999998,
+        "ndcg10": 0.877132310945579,
+        "sensitive": 0.15266666666666667,
+        "unique": 24
+      },
+      "tabularisai_zs_thr": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.3292,
+        "ndcg10": 0.915103680827221,
+        "sensitive": 0.12733333333333333,
+        "unique": 24
+      },
+      "tabularisai_probe": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": -0.15026666666666672,
+        "ndcg10": 0.762459389801768,
+        "sensitive": 0.04533333333333334,
+        "unique": 24
+      },
+      "tabularisai_ft": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.3912,
+        "ndcg10": 0.8915954199066404,
+        "sensitive": 0.068,
+        "unique": 24
+      },
+      "ukr_detect_zs": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": -0.17409999999999998,
+        "ndcg10": 0.7588766866005309,
+        "sensitive": 0.25866666666666666,
+        "unique": 24
+      },
+      "ukr_detect_zs_thr": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.13,
+        "ndcg10": 0.8937429617025658,
+        "sensitive": 0.082,
+        "unique": 24
+      },
+      "ukr_detect_probe": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.31326666666666664,
+        "ndcg10": 0.8815896752687615,
+        "sensitive": 0.06066666666666667,
+        "unique": 24
+      },
+      "ukr_detect_ft": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.33593333333333325,
+        "ndcg10": 0.919588835327391,
+        "sensitive": 0.08,
+        "unique": 24
+      },
+      "nli_zs": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.6502666666666668,
+        "ndcg10": 0.9279499921931494,
+        "sensitive": 0.009333333333333334,
+        "unique": 19
+      },
+      "nli_zs_thr": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.4545333333333333,
+        "ndcg10": 0.91449710335787,
+        "sensitive": 0.07533333333333334,
+        "unique": 24
+      },
+      "mbert_probe": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": -0.08306666666666668,
+        "ndcg10": 0.7780447467558852,
+        "sensitive": 0.056,
+        "unique": 24
+      },
+      "mbert_ft": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.1218666666666666,
+        "ndcg10": 0.8650141424626965,
+        "sensitive": 0.05466666666666667,
+        "unique": 24
+      },
+      "xlmr_probe": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.4090999999999999,
+        "ndcg10": 0.9433966614005266,
+        "sensitive": 0.042666666666666665,
+        "unique": 24
+      },
+      "xlmr_ft": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.2724,
+        "ndcg10": 0.9059295274916381,
+        "sensitive": 0.038,
+        "unique": 24
+      },
+      "oracle": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.8533333333333334,
+        "ndcg10": 1.0,
+        "sensitive": 0.084,
+        "unique": 24
+      },
+      "random": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": -0.7607333333333334,
+        "ndcg10": null,
+        "sensitive": 0.2946666666666667,
+        "unique": 140
+      }
+    },
+    "Бадьорий": {
+      "lexicon_rule": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.25443333333333334,
+        "ndcg10": 0.8902619224501105,
+        "sensitive": 0.168,
+        "unique": 24
+      },
+      "majority": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": -0.051600000000000014,
+        "ndcg10": 0.6471146560544062,
+        "sensitive": 0.1,
+        "unique": 24
+      },
+      "lexicon_tuned": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.27464666666666665,
+        "ndcg10": 0.8702504482976274,
+        "sensitive": 0.17,
+        "unique": 24
+      },
+      "lexicon_logreg": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.19162666666666664,
+        "ndcg10": 0.879787691769312,
+        "sensitive": 0.15066666666666667,
+        "unique": 24
+      },
+      "naive_bayes": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.2896466666666666,
+        "ndcg10": 0.8637694829790835,
+        "sensitive": 0.208,
+        "unique": 24
+      },
+      "logreg": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.23727999999999996,
+        "ndcg10": 0.9064429247011166,
+        "sensitive": 0.027333333333333334,
+        "unique": 24
+      },
+      "linear_svm": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.3078066666666667,
+        "ndcg10": 0.8859999167696448,
+        "sensitive": 0.03666666666666667,
+        "unique": 24
+      },
+      "random_forest": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.06620666666666665,
+        "ndcg10": 0.8377124126704611,
+        "sensitive": 0.046,
+        "unique": 24
+      },
+      "knn": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.09874666666666664,
+        "ndcg10": 0.7002925286095986,
+        "sensitive": 0.08866666666666667,
+        "unique": 24
+      },
+      "mlp": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.38765333333333335,
+        "ndcg10": 0.8819427858219127,
+        "sensitive": 0.062,
+        "unique": 24
+      },
+      "cnn": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": -0.021500000000000023,
+        "ndcg10": 0.7477675479283563,
+        "sensitive": 0.122,
+        "unique": 24
+      },
+      "bilstm": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": -0.32624000000000003,
+        "ndcg10": 0.5096199894936071,
+        "sensitive": 0.29533333333333334,
+        "unique": 24
+      },
+      "tabularisai_zs": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.45346,
+        "ndcg10": 0.9393692096661792,
+        "sensitive": 0.13333333333333333,
+        "unique": 24
+      },
+      "tabularisai_zs_thr": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.47716000000000003,
+        "ndcg10": 0.9533922183510215,
+        "sensitive": 0.092,
+        "unique": 24
+      },
+      "tabularisai_probe": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.22868666666666665,
+        "ndcg10": 0.8104806661915201,
+        "sensitive": 0.050666666666666665,
+        "unique": 24
+      },
+      "tabularisai_ft": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.5163733333333334,
+        "ndcg10": 0.9347117510117257,
+        "sensitive": 0.08133333333333333,
+        "unique": 24
+      },
+      "ukr_detect_zs": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.1464933333333333,
+        "ndcg10": 0.8513013557508784,
+        "sensitive": 0.22266666666666668,
+        "unique": 24
+      },
+      "ukr_detect_zs_thr": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.3552866666666667,
+        "ndcg10": 0.9149060451322412,
+        "sensitive": 0.08133333333333333,
+        "unique": 24
+      },
+      "ukr_detect_probe": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.41871333333333327,
+        "ndcg10": 0.9640325742461776,
+        "sensitive": 0.09933333333333333,
+        "unique": 24
+      },
+      "ukr_detect_ft": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.47155333333333327,
+        "ndcg10": 0.9476953833535023,
+        "sensitive": 0.07533333333333334,
+        "unique": 24
+      },
+      "nli_zs": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.5793666666666666,
+        "ndcg10": 0.9386192245715055,
+        "sensitive": 0.02266666666666667,
+        "unique": 23
+      },
+      "nli_zs_thr": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.48712666666666665,
+        "ndcg10": 0.9252911172692929,
+        "sensitive": 0.09066666666666667,
+        "unique": 24
+      },
+      "mbert_probe": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.23002666666666663,
+        "ndcg10": 0.8868372543327162,
+        "sensitive": 0.122,
+        "unique": 24
+      },
+      "mbert_ft": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.35918,
+        "ndcg10": 0.9003931440257755,
+        "sensitive": 0.17866666666666667,
+        "unique": 24
+      },
+      "xlmr_probe": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.48118666666666665,
+        "ndcg10": 0.9557271625316378,
+        "sensitive": 0.13066666666666665,
+        "unique": 24
+      },
+      "xlmr_ft": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.47182666666666667,
+        "ndcg10": 0.9275392440786775,
+        "sensitive": 0.06533333333333333,
+        "unique": 24
+      },
+      "oracle": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": 0.7023999999999999,
+        "ndcg10": 1.0,
+        "sensitive": 0.14,
+        "unique": 24
+      },
+      "random": {
+        "unsafe_gold": 0.0,
+        "relevance_gold": -0.27222,
+        "ndcg10": null,
+        "sensitive": 0.2946666666666667,
+        "unique": 140
+      }
+    }
+  },
+  "summary": {
+    "lexicon_rule": {
+      "unsafe_risk_states": 0.22783333333333333,
+      "relevance_all_states": 0.23368333333333327,
+      "ndcg10_all_states": 0.8968060282017084
+    },
+    "majority": {
+      "unsafe_risk_states": 0.4165,
+      "relevance_all_states": -0.36802777777777784,
+      "ndcg10_all_states": 0.6399069618203022
+    },
+    "lexicon_tuned": {
+      "unsafe_risk_states": 0.3095,
+      "relevance_all_states": -0.02199888888888892,
+      "ndcg10_all_states": 0.8042679989953871
+    },
+    "lexicon_logreg": {
+      "unsafe_risk_states": 0.4066666666666667,
+      "relevance_all_states": 0.0028544444444444095,
+      "ndcg10_all_states": 0.843336477978491
+    },
+    "naive_bayes": {
+      "unsafe_risk_states": 0.4116666666666667,
+      "relevance_all_states": -0.3196722222222223,
+      "ndcg10_all_states": 0.7024356323908539
+    },
+    "logreg": {
+      "unsafe_risk_states": 0.29166666666666663,
+      "relevance_all_states": -0.14621111111111115,
+      "ndcg10_all_states": 0.8010643303590621
+    },
+    "linear_svm": {
+      "unsafe_risk_states": 0.29100000000000004,
+      "relevance_all_states": -0.09557888888888892,
+      "ndcg10_all_states": 0.8061016446212212
+    },
+    "random_forest": {
+      "unsafe_risk_states": 0.24766666666666667,
+      "relevance_all_states": -0.1250866666666667,
+      "ndcg10_all_states": 0.7975035434027394
+    },
+    "knn": {
+      "unsafe_risk_states": 0.29333333333333333,
+      "relevance_all_states": -0.03353111111111114,
+      "ndcg10_all_states": 0.76370512121858
+    },
+    "mlp": {
+      "unsafe_risk_states": 0.29400000000000004,
+      "relevance_all_states": 0.048979999999999975,
+      "ndcg10_all_states": 0.8201641762182645
+    },
+    "cnn": {
+      "unsafe_risk_states": 0.5491666666666666,
+      "relevance_all_states": -0.46790000000000004,
+      "ndcg10_all_states": 0.7083222404479704
+    },
+    "bilstm": {
+      "unsafe_risk_states": 0.5748333333333333,
+      "relevance_all_states": -0.7639022222222223,
+      "ndcg10_all_states": 0.5321899066831063
+    },
+    "tabularisai_zs": {
+      "unsafe_risk_states": 0.2866666666666667,
+      "relevance_all_states": 0.11345444444444441,
+      "ndcg10_all_states": 0.8707371521707049
+    },
+    "tabularisai_zs_thr": {
+      "unsafe_risk_states": 0.28783333333333333,
+      "relevance_all_states": 0.2867733333333333,
+      "ndcg10_all_states": 0.8824231853131966
+    },
+    "tabularisai_probe": {
+      "unsafe_risk_states": 0.31466666666666665,
+      "relevance_all_states": -0.13280444444444447,
+      "ndcg10_all_states": 0.772301158157922
+    },
+    "tabularisai_ft": {
+      "unsafe_risk_states": 0.1655,
+      "relevance_all_states": 0.36597888888888885,
+      "ndcg10_all_states": 0.9032357578789436
+    },
+    "ukr_detect_zs": {
+      "unsafe_risk_states": 0.32716666666666666,
+      "relevance_all_states": -0.11345555555555557,
+      "ndcg10_all_states": 0.7755570667543351
+    },
+    "ukr_detect_zs_thr": {
+      "unsafe_risk_states": 0.23316666666666666,
+      "relevance_all_states": 0.0878911111111111,
+      "ndcg10_all_states": 0.87931623568897
+    },
+    "ukr_detect_probe": {
+      "unsafe_risk_states": 0.14066666666666666,
+      "relevance_all_states": 0.2665988888888889,
+      "ndcg10_all_states": 0.8815397817356332
+    },
+    "ukr_detect_ft": {
+      "unsafe_risk_states": 0.15466666666666667,
+      "relevance_all_states": 0.34886222222222213,
+      "ndcg10_all_states": 0.9213297139470371
+    },
+    "nli_zs": {
+      "unsafe_risk_states": 0.03883333333333333,
+      "relevance_all_states": 0.5927344444444446,
+      "ndcg10_all_states": 0.9201148262611639
+    },
+    "nli_zs_thr": {
+      "unsafe_risk_states": 0.0625,
+      "relevance_all_states": 0.5140399999999999,
+      "ndcg10_all_states": 0.8987278563922122
+    },
+    "mbert_probe": {
+      "unsafe_risk_states": 0.252,
+      "relevance_all_states": -0.10533666666666668,
+      "ndcg10_all_states": 0.7714198263360409
+    },
+    "mbert_ft": {
+      "unsafe_risk_states": 0.26816666666666666,
+      "relevance_all_states": 0.0134833333333333,
+      "ndcg10_all_states": 0.8667125816696156
+    },
+    "xlmr_probe": {
+      "unsafe_risk_states": 0.11383333333333334,
+      "relevance_all_states": 0.4165933333333333,
+      "ndcg10_all_states": 0.9368756524192787
+    },
+    "xlmr_ft": {
+      "unsafe_risk_states": 0.19966666666666666,
+      "relevance_all_states": 0.2009133333333333,
+      "ndcg10_all_states": 0.8886956025807823
+    },
+    "oracle": {
+      "unsafe_risk_states": 0.0,
+      "relevance_all_states": 0.8943733333333334,
+      "ndcg10_all_states": 1.0
+    },
+    "random": {
+      "unsafe_risk_states": 0.59,
+      "relevance_all_states": -0.7787344444444445,
+      "ndcg10_all_states": null
+    }
+  }
+}

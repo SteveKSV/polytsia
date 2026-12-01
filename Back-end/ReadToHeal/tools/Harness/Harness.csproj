@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseAppHost>false</UseAppHost>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../ReadToHeal.Api/Recommendation/*.cs" />
+    <Compile Include="../../ReadToHeal.Api/Content/*.cs" />
+    <Compile Include="../../ReadToHeal.Api/Data/ImportModels.cs" />
+  </ItemGroup>
+</Project>

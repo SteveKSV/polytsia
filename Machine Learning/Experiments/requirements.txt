@@ -1,0 +1,13 @@
+torch>=2.1
+transformers>=4.40
+datasets>=2.18
+sentencepiece
+protobuf
+numpy
+matplotlib
+psutil
+openpyxl
+scikit-learn>=1.3
+scipy
+pandas
+jupyter

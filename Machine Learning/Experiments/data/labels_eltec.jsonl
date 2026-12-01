@@ -1,0 +1,500 @@
+{"id": "e001", "labels": ["love", "joy"], "primary": "love"}
+{"id": "e002", "labels": ["joy", "love"], "primary": "joy"}
+{"id": "e003", "labels": ["love", "joy", "contempt"], "primary": "love"}
+{"id": "e004", "labels": ["fear", "anger"], "primary": "fear"}
+{"id": "e005", "labels": ["sadness", "love"], "primary": "sadness"}
+{"id": "e006", "labels": ["sadness", "fear"], "primary": "sadness"}
+{"id": "e007", "labels": ["sadness", "fear"], "primary": "sadness"}
+{"id": "e008", "labels": ["sadness", "contempt"], "primary": "sadness"}
+{"id": "e009", "labels": ["sadness", "surprise"], "primary": "sadness"}
+{"id": "e010", "labels": ["love", "joy", "gratitude", "sadness"], "primary": "love"}
+{"id": "e011", "labels": ["gratitude", "love", "fear", "surprise"], "primary": "gratitude"}
+{"id": "e012", "labels": ["sadness", "surprise", "contempt"], "primary": "sadness"}
+{"id": "e013", "labels": ["anger", "sadness"], "primary": "anger"}
+{"id": "e014", "labels": ["joy", "anger", "surprise"], "primary": "joy"}
+{"id": "e015", "labels": ["fear", "sadness"], "primary": "fear"}
+{"id": "e016", "labels": ["anger", "joy", "contempt"], "primary": "anger"}
+{"id": "e017", "labels": ["love", "joy", "sadness"], "primary": "love"}
+{"id": "e018", "labels": ["sadness", "fear", "frustration"], "primary": "sadness"}
+{"id": "e019", "labels": ["fear", "contempt"], "primary": "fear"}
+{"id": "e020", "labels": ["anger", "fear", "frustration"], "primary": "anger"}
+{"id": "e021", "labels": ["love", "sadness", "surprise"], "primary": "love"}
+{"id": "e022", "labels": ["frustration", "sadness", "joy"], "primary": "frustration"}
+{"id": "e023", "labels": ["anger", "sadness", "joy"], "primary": "anger"}
+{"id": "e024", "labels": ["fear", "joy"], "primary": "fear"}
+{"id": "e025", "labels": ["joy", "contempt"], "primary": "joy"}
+{"id": "e026", "labels": ["anger", "joy", "contempt", "surprise"], "primary": "anger"}
+{"id": "e027", "labels": ["love", "sadness", "anger"], "primary": "love"}
+{"id": "e028", "labels": ["surprise", "love", "fear"], "primary": "surprise"}
+{"id": "e029", "labels": ["surprise", "fear", "joy"], "primary": "surprise"}
+{"id": "e030", "labels": ["love", "surprise"], "primary": "love"}
+{"id": "e031", "labels": ["joy", "disgust", "contempt"], "primary": "joy"}
+{"id": "e032", "labels": ["surprise", "contempt", "sadness", "frustration"], "primary": "surprise"}
+{"id": "e033", "labels": ["surprise", "anger", "fear"], "primary": "anger"}
+{"id": "e034", "labels": ["contempt", "sadness"], "primary": "contempt"}
+{"id": "e035", "labels": ["sadness", "contempt", "joy"], "primary": "sadness"}
+{"id": "e036", "labels": ["frustration", "anger", "fear"], "primary": "frustration"}
+{"id": "e037", "labels": ["frustration", "joy", "contempt"], "primary": "frustration"}
+{"id": "e038", "labels": ["sadness", "anger", "surprise", "fear"], "primary": "sadness"}
+{"id": "e039", "labels": ["sadness", "fear", "gratitude"], "primary": "sadness"}
+{"id": "e040", "labels": ["joy", "gratitude", "surprise"], "primary": "joy"}
+{"id": "e041", "labels": ["surprise", "sadness", "love"], "primary": "surprise"}
+{"id": "e042", "labels": ["gratitude", "joy"], "primary": "gratitude"}
+{"id": "e043", "labels": ["joy", "anger", "surprise", "contempt"], "primary": "joy"}
+{"id": "e044", "labels": ["sadness", "fear", "surprise"], "primary": "sadness"}
+{"id": "e045", "labels": ["sadness", "love", "anger"], "primary": "sadness"}
+{"id": "e046", "labels": ["sadness", "love", "fear", "contempt"], "primary": "sadness"}
+{"id": "e047", "labels": ["sadness", "fear", "love"], "primary": "sadness"}
+{"id": "e048", "labels": ["sadness", "love"], "primary": "sadness"}
+{"id": "e049", "labels": ["sadness", "contempt", "love"], "primary": "sadness"}
+{"id": "e050", "labels": ["sadness", "gratitude", "anger"], "primary": "sadness"}
+{"id": "e051", "labels": ["sadness", "contempt", "gratitude"], "primary": "sadness"}
+{"id": "e052", "labels": ["sadness", "joy", "gratitude", "contempt"], "primary": "sadness"}
+{"id": "e053", "labels": ["love", "fear", "surprise"], "primary": "love"}
+{"id": "e054", "labels": ["love", "joy", "fear"], "primary": "love"}
+{"id": "e055", "labels": ["love", "joy", "contempt"], "primary": "love"}
+{"id": "e056", "labels": ["joy", "love", "surprise"], "primary": "joy"}
+{"id": "e057", "labels": ["anger", "sadness", "love"], "primary": "anger"}
+{"id": "e058", "labels": ["sadness", "frustration", "love"], "primary": "sadness"}
+{"id": "e059", "labels": ["disgust", "fear", "contempt"], "primary": "disgust"}
+{"id": "e060", "labels": ["sadness", "love", "joy", "gratitude"], "primary": "sadness"}
+{"id": "e061", "labels": ["love", "joy", "sadness"], "primary": "love"}
+{"id": "e062", "labels": ["sadness", "love"], "primary": "sadness"}
+{"id": "e063", "labels": ["sadness", "love"], "primary": "sadness"}
+{"id": "e064", "labels": ["love", "sadness"], "primary": "love"}
+{"id": "e065", "labels": ["sadness", "anger", "love", "surprise"], "primary": "sadness"}
+{"id": "e066", "labels": ["sadness", "fear", "love"], "primary": "sadness"}
+{"id": "e067", "labels": ["fear", "love"], "primary": "fear"}
+{"id": "e068", "labels": ["anger", "love", "fear"], "primary": "anger"}
+{"id": "e069", "labels": ["fear", "sadness", "surprise"], "primary": "fear"}
+{"id": "e070", "labels": ["joy", "love"], "primary": "joy"}
+{"id": "e071", "labels": ["fear", "sadness"], "primary": "fear"}
+{"id": "e072", "labels": ["fear", "sadness", "surprise", "anger"], "primary": "fear"}
+{"id": "e073", "labels": ["anger", "joy", "contempt"], "primary": "anger"}
+{"id": "e074", "labels": ["joy", "love", "sadness"], "primary": "joy"}
+{"id": "e075", "labels": ["sadness", "contempt"], "primary": "sadness"}
+{"id": "e076", "labels": ["sadness", "love"], "primary": "sadness"}
+{"id": "e077", "labels": ["sadness", "frustration", "love"], "primary": "sadness"}
+{"id": "e078", "labels": ["sadness", "frustration"], "primary": "sadness"}
+{"id": "e079", "labels": ["sadness", "fear", "love"], "primary": "sadness"}
+{"id": "e080", "labels": ["sadness", "love"], "primary": "sadness"}
+{"id": "e081", "labels": ["joy", "love", "surprise", "sadness"], "primary": "joy"}
+{"id": "e082", "labels": ["love", "joy"], "primary": "love"}
+{"id": "e083", "labels": ["love", "joy", "fear"], "primary": "love"}
+{"id": "e084", "labels": ["fear", "sadness", "surprise"], "primary": "fear"}
+{"id": "e085", "labels": ["joy", "sadness"], "primary": "joy"}
+{"id": "e086", "labels": ["joy", "love", "contempt"], "primary": "joy"}
+{"id": "e087", "labels": ["love", "joy", "sadness"], "primary": "love"}
+{"id": "e088", "labels": ["love", "sadness"], "primary": "love"}
+{"id": "e089", "labels": ["love", "anger", "joy", "contempt"], "primary": "love"}
+{"id": "e090", "labels": ["anger", "sadness", "contempt"], "primary": "anger"}
+{"id": "e091", "labels": ["sadness", "fear"], "primary": "sadness"}
+{"id": "e092", "labels": ["sadness", "contempt", "frustration"], "primary": "sadness"}
+{"id": "e093", "labels": ["sadness", "contempt"], "primary": "sadness"}
+{"id": "e094", "labels": ["sadness", "anger", "fear", "frustration"], "primary": "sadness"}
+{"id": "e095", "labels": ["sadness", "anger", "fear"], "primary": "sadness"}
+{"id": "e096", "labels": ["frustration", "contempt", "sadness"], "primary": "frustration"}
+{"id": "e097", "labels": ["contempt", "surprise"], "primary": "contempt"}
+{"id": "e098", "labels": ["surprise", "joy"], "primary": "surprise"}
+{"id": "e099", "labels": ["fear", "anger", "contempt"], "primary": "fear"}
+{"id": "e100", "labels": ["neutral"], "primary": "neutral"}
+{"id": "e101", "labels": ["neutral"], "primary": "neutral"}
+{"id": "e102", "labels": ["surprise", "fear", "frustration"], "primary": "surprise"}
+{"id": "e103", "labels": ["neutral"], "primary": "neutral"}
+{"id": "e104", "labels": ["joy", "gratitude", "contempt"], "primary": "joy"}
+{"id": "e105", "labels": ["joy", "surprise"], "primary": "joy"}
+{"id": "e106", "labels": ["surprise", "joy"], "primary": "surprise"}
+{"id": "e107", "labels": ["joy", "fear"], "primary": "joy"}
+{"id": "e108", "labels": ["anger", "sadness", "surprise"], "primary": "anger"}
+{"id": "e109", "labels": ["frustration", "contempt"], "primary": "frustration"}
+{"id": "e110", "labels": ["contempt", "love", "joy"], "primary": "contempt"}
+{"id": "e111", "labels": ["love", "sadness", "joy"], "primary": "love"}
+{"id": "e112", "labels": ["frustration", "anger", "contempt"], "primary": "frustration"}
+{"id": "e113", "labels": ["love", "sadness", "fear"], "primary": "love"}
+{"id": "e114", "labels": ["joy", "love", "surprise"], "primary": "joy"}
+{"id": "e115", "labels": ["contempt", "fear"], "primary": "contempt"}
+{"id": "e116", "labels": ["contempt", "disgust", "frustration"], "primary": "contempt"}
+{"id": "e117", "labels": ["anger", "fear", "sadness"], "primary": "anger"}
+{"id": "e118", "labels": ["joy", "contempt"], "primary": "joy"}
+{"id": "e119", "labels": ["sadness", "fear", "joy"], "primary": "sadness"}
+{"id": "e120", "labels": ["love", "fear", "contempt"], "primary": "love"}
+{"id": "e121", "labels": ["contempt", "joy", "anger"], "primary": "contempt"}
+{"id": "e122", "labels": ["love", "joy", "sadness"], "primary": "love"}
+{"id": "e123", "labels": ["sadness", "joy"], "primary": "sadness"}
+{"id": "e124", "labels": ["sadness", "contempt", "frustration"], "primary": "sadness"}
+{"id": "e125", "labels": ["joy", "contempt"], "primary": "joy"}
+{"id": "e126", "labels": ["sadness", "surprise", "love"], "primary": "sadness"}
+{"id": "e127", "labels": ["fear", "anger", "disgust", "sadness"], "primary": "fear"}
+{"id": "e128", "labels": ["fear", "disgust", "sadness", "anger"], "primary": "fear"}
+{"id": "e129", "labels": ["fear", "sadness"], "primary": "fear"}
+{"id": "e130", "labels": ["anger", "sadness", "fear", "disgust"], "primary": "anger"}
+{"id": "e131", "labels": ["sadness", "fear", "love"], "primary": "sadness"}
+{"id": "e132", "labels": ["anger", "fear", "contempt"], "primary": "anger"}
+{"id": "e133", "labels": ["anger", "disgust", "sadness", "contempt"], "primary": "anger"}
+{"id": "e134", "labels": ["surprise", "fear", "anger"], "primary": "surprise"}
+{"id": "e135", "labels": ["joy", "fear", "love"], "primary": "joy"}
+{"id": "e136", "labels": ["joy", "surprise"], "primary": "joy"}
+{"id": "e137", "labels": ["sadness", "anger", "contempt"], "primary": "sadness"}
+{"id": "e138", "labels": ["anger", "joy", "disgust", "contempt"], "primary": "anger"}
+{"id": "e139", "labels": ["fear", "surprise"], "primary": "fear"}
+{"id": "e140", "labels": ["love", "anger", "surprise", "contempt"], "primary": "love"}
+{"id": "e141", "labels": ["anger", "contempt"], "primary": "anger"}
+{"id": "e142", "labels": ["fear", "contempt", "sadness"], "primary": "fear"}
+{"id": "e143", "labels": ["anger", "sadness", "fear", "love"], "primary": "anger"}
+{"id": "e144", "labels": ["fear", "sadness", "contempt", "surprise"], "primary": "fear"}
+{"id": "e145", "labels": ["love", "anger", "sadness", "joy"], "primary": "love"}
+{"id": "e146", "labels": ["fear", "sadness", "contempt"], "primary": "fear"}
+{"id": "e147", "labels": ["fear", "surprise"], "primary": "fear"}
+{"id": "e148", "labels": ["sadness", "fear", "anger", "surprise"], "primary": "sadness"}
+{"id": "e149", "labels": ["fear", "sadness"], "primary": "fear"}
+{"id": "e150", "labels": ["sadness", "joy", "disgust", "anger"], "primary": "sadness"}
+{"id": "e151", "labels": ["frustration", "anger", "contempt"], "primary": "frustration"}
+{"id": "e152", "labels": ["disgust", "anger", "frustration"], "primary": "disgust"}
+{"id": "e153", "labels": ["fear", "sadness"], "primary": "fear"}
+{"id": "e154", "labels": ["fear", "joy", "surprise"], "primary": "fear"}
+{"id": "e155", "labels": ["fear", "joy"], "primary": "fear"}
+{"id": "e156", "labels": ["fear", "surprise"], "primary": "fear"}
+{"id": "e157", "labels": ["fear", "sadness"], "primary": "fear"}
+{"id": "e158", "labels": ["sadness", "anger", "fear", "surprise"], "primary": "sadness"}
+{"id": "e159", "labels": ["sadness", "gratitude"], "primary": "sadness"}
+{"id": "e160", "labels": ["joy", "love"], "primary": "joy"}
+{"id": "e161", "labels": ["sadness", "love"], "primary": "sadness"}
+{"id": "e162", "labels": ["contempt", "anger"], "primary": "contempt"}
+{"id": "e163", "labels": ["joy", "love"], "primary": "joy"}
+{"id": "e164", "labels": ["love", "joy", "fear"], "primary": "love"}
+{"id": "e165", "labels": ["joy", "love", "surprise"], "primary": "joy"}
+{"id": "e166", "labels": ["frustration", "sadness", "fear"], "primary": "frustration"}
+{"id": "e167", "labels": ["sadness", "joy", "love"], "primary": "sadness"}
+{"id": "e168", "labels": ["joy"], "primary": "joy"}
+{"id": "e169", "labels": ["joy", "love"], "primary": "joy"}
+{"id": "e170", "labels": ["love", "joy", "contempt", "sadness"], "primary": "love"}
+{"id": "e171", "labels": ["joy", "sadness"], "primary": "joy"}
+{"id": "e172", "labels": ["joy", "love", "fear"], "primary": "joy"}
+{"id": "e173", "labels": ["fear", "joy"], "primary": "fear"}
+{"id": "e174", "labels": ["fear", "sadness"], "primary": "fear"}
+{"id": "e175", "labels": ["frustration", "contempt", "surprise"], "primary": "frustration"}
+{"id": "e176", "labels": ["sadness", "frustration", "contempt"], "primary": "sadness"}
+{"id": "e177", "labels": ["love", "contempt", "joy"], "primary": "love"}
+{"id": "e178", "labels": ["love", "joy", "sadness"], "primary": "love"}
+{"id": "e179", "labels": ["anger", "sadness", "contempt"], "primary": "anger"}
+{"id": "e180", "labels": ["frustration", "sadness", "anger"], "primary": "frustration"}
+{"id": "e181", "labels": ["love", "sadness", "anger"], "primary": "love"}
+{"id": "e182", "labels": ["sadness", "anger", "contempt", "fear"], "primary": "sadness"}
+{"id": "e183", "labels": ["sadness", "contempt", "surprise"], "primary": "sadness"}
+{"id": "e184", "labels": ["anger", "sadness", "contempt"], "primary": "anger"}
+{"id": "e185", "labels": ["sadness", "love"], "primary": "sadness"}
+{"id": "e186", "labels": ["sadness", "anger", "fear"], "primary": "sadness"}
+{"id": "e187", "labels": ["love", "fear", "sadness"], "primary": "love"}
+{"id": "e188", "labels": ["sadness", "contempt", "frustration"], "primary": "sadness"}
+{"id": "e189", "labels": ["disgust", "fear", "love"], "primary": "disgust"}
+{"id": "e190", "labels": ["joy", "contempt"], "primary": "joy"}
+{"id": "e191", "labels": ["contempt", "sadness", "love"], "primary": "contempt"}
+{"id": "e192", "labels": ["sadness", "disgust", "anger"], "primary": "sadness"}
+{"id": "e193", "labels": ["contempt", "sadness", "anger"], "primary": "contempt"}
+{"id": "e194", "labels": ["anger", "contempt", "fear"], "primary": "anger"}
+{"id": "e195", "labels": ["sadness", "love", "joy"], "primary": "sadness"}
+{"id": "e196", "labels": ["sadness", "fear", "contempt", "frustration"], "primary": "sadness"}
+{"id": "e197", "labels": ["sadness", "contempt", "anger"], "primary": "sadness"}
+{"id": "e198", "labels": ["anger", "surprise", "contempt"], "primary": "anger"}
+{"id": "e199", "labels": ["sadness", "disgust", "anger"], "primary": "sadness"}
+{"id": "e200", "labels": ["sadness", "gratitude"], "primary": "sadness"}
+{"id": "e201", "labels": ["sadness", "joy", "surprise"], "primary": "sadness"}
+{"id": "e202", "labels": ["contempt", "anger"], "primary": "contempt"}
+{"id": "e203", "labels": ["contempt", "anger", "joy"], "primary": "contempt"}
+{"id": "e204", "labels": ["love", "sadness", "fear"], "primary": "love"}
+{"id": "e205", "labels": ["sadness", "joy"], "primary": "sadness"}
+{"id": "e206", "labels": ["contempt", "joy", "anger"], "primary": "contempt"}
+{"id": "e207", "labels": ["contempt", "sadness", "anger"], "primary": "contempt"}
+{"id": "e208", "labels": ["joy", "sadness", "fear"], "primary": "joy"}
+{"id": "e209", "labels": ["surprise", "joy", "fear"], "primary": "surprise"}
+{"id": "e210", "labels": ["joy", "contempt", "surprise"], "primary": "joy"}
+{"id": "e211", "labels": ["anger", "fear", "frustration"], "primary": "anger"}
+{"id": "e212", "labels": ["fear", "sadness"], "primary": "fear"}
+{"id": "e213", "labels": ["fear", "joy", "anger"], "primary": "fear"}
+{"id": "e214", "labels": ["joy", "frustration", "fear"], "primary": "joy"}
+{"id": "e215", "labels": ["joy", "fear", "contempt"], "primary": "joy"}
+{"id": "e216", "labels": ["anger", "contempt", "fear", "sadness"], "primary": "anger"}
+{"id": "e217", "labels": ["fear", "sadness"], "primary": "fear"}
+{"id": "e218", "labels": ["fear", "love", "joy", "sadness"], "primary": "fear"}
+{"id": "e219", "labels": ["sadness", "anger", "love"], "primary": "sadness"}
+{"id": "e220", "labels": ["frustration", "fear", "sadness"], "primary": "frustration"}
+{"id": "e221", "labels": ["sadness", "fear", "love"], "primary": "sadness"}
+{"id": "e222", "labels": ["sadness", "anger", "love"], "primary": "sadness"}
+{"id": "e223", "labels": ["contempt", "anger", "love"], "primary": "contempt"}
+{"id": "e224", "labels": ["joy", "frustration"], "primary": "joy"}
+{"id": "e225", "labels": ["anger", "contempt", "fear"], "primary": "anger"}
+{"id": "e226", "labels": ["contempt", "sadness"], "primary": "contempt"}
+{"id": "e227", "labels": ["fear", "sadness", "contempt"], "primary": "fear"}
+{"id": "e228", "labels": ["contempt", "joy"], "primary": "contempt"}
+{"id": "e229", "labels": ["anger", "sadness", "fear", "contempt"], "primary": "anger"}
+{"id": "e230", "labels": ["joy", "gratitude", "disgust", "contempt"], "primary": "joy"}
+{"id": "e231", "labels": ["sadness", "fear", "anger"], "primary": "sadness"}
+{"id": "e232", "labels": ["anger", "sadness", "contempt"], "primary": "anger"}
+{"id": "e233", "labels": ["fear", "contempt"], "primary": "fear"}
+{"id": "e234", "labels": ["love", "contempt", "surprise"], "primary": "love"}
+{"id": "e235", "labels": ["contempt", "sadness", "love"], "primary": "contempt"}
+{"id": "e236", "labels": ["contempt", "joy"], "primary": "contempt"}
+{"id": "e237", "labels": ["contempt", "sadness", "anger"], "primary": "contempt"}
+{"id": "e238", "labels": ["fear", "joy", "anger"], "primary": "fear"}
+{"id": "e239", "labels": ["contempt", "fear"], "primary": "contempt"}
+{"id": "e240", "labels": ["love", "joy"], "primary": "love"}
+{"id": "e241", "labels": ["joy", "love"], "primary": "joy"}
+{"id": "e242", "labels": ["contempt", "sadness"], "primary": "contempt"}
+{"id": "e243", "labels": ["fear", "anger"], "primary": "fear"}
+{"id": "e244", "labels": ["disgust", "contempt", "surprise"], "primary": "disgust"}
+{"id": "e245", "labels": ["surprise", "sadness"], "primary": "surprise"}
+{"id": "e246", "labels": ["sadness", "joy"], "primary": "sadness"}
+{"id": "e247", "labels": ["fear", "anger", "contempt"], "primary": "fear"}
+{"id": "e248", "labels": ["contempt", "joy"], "primary": "contempt"}
+{"id": "e249", "labels": ["contempt", "fear", "surprise"], "primary": "contempt"}
+{"id": "e250", "labels": ["fear", "contempt", "frustration"], "primary": "fear"}
+{"id": "e251", "labels": ["fear", "contempt"], "primary": "fear"}
+{"id": "e252", "labels": ["anger", "contempt", "fear"], "primary": "anger"}
+{"id": "e253", "labels": ["surprise", "contempt", "joy"], "primary": "surprise"}
+{"id": "e254", "labels": ["contempt", "joy"], "primary": "contempt"}
+{"id": "e255", "labels": ["anger", "contempt"], "primary": "anger"}
+{"id": "e256", "labels": ["anger", "disgust", "contempt"], "primary": "anger"}
+{"id": "e257", "labels": ["fear", "disgust"], "primary": "fear"}
+{"id": "e258", "labels": ["fear"], "primary": "fear"}
+{"id": "e259", "labels": ["sadness", "anger"], "primary": "sadness"}
+{"id": "e260", "labels": ["joy", "fear", "sadness"], "primary": "joy"}
+{"id": "e261", "labels": ["frustration", "sadness", "fear"], "primary": "frustration"}
+{"id": "e262", "labels": ["fear", "anger", "sadness"], "primary": "fear"}
+{"id": "e263", "labels": ["anger", "fear"], "primary": "anger"}
+{"id": "e264", "labels": ["sadness", "joy"], "primary": "sadness"}
+{"id": "e265", "labels": ["frustration", "contempt", "joy"], "primary": "frustration"}
+{"id": "e266", "labels": ["contempt", "fear", "joy"], "primary": "contempt"}
+{"id": "e267", "labels": ["love", "frustration"], "primary": "love"}
+{"id": "e268", "labels": ["frustration", "love", "joy"], "primary": "frustration"}
+{"id": "e269", "labels": ["sadness", "anger"], "primary": "sadness"}
+{"id": "e270", "labels": ["fear", "love", "sadness"], "primary": "fear"}
+{"id": "e271", "labels": ["frustration", "joy"], "primary": "frustration"}
+{"id": "e272", "labels": ["anger", "contempt", "joy"], "primary": "anger"}
+{"id": "e273", "labels": ["frustration", "joy", "disgust"], "primary": "frustration"}
+{"id": "e274", "labels": ["joy", "love", "contempt"], "primary": "joy"}
+{"id": "e275", "labels": ["love", "joy", "contempt"], "primary": "love"}
+{"id": "e276", "labels": ["fear", "disgust"], "primary": "fear"}
+{"id": "e277", "labels": ["love", "joy"], "primary": "love"}
+{"id": "e278", "labels": ["contempt", "joy"], "primary": "contempt"}
+{"id": "e279", "labels": ["joy", "anger"], "primary": "joy"}
+{"id": "e280", "labels": ["sadness", "fear", "surprise"], "primary": "sadness"}
+{"id": "e281", "labels": ["fear", "contempt", "sadness"], "primary": "fear"}
+{"id": "e282", "labels": ["anger", "fear", "sadness"], "primary": "anger"}
+{"id": "e283", "labels": ["joy", "frustration"], "primary": "joy"}
+{"id": "e284", "labels": ["fear", "sadness"], "primary": "fear"}
+{"id": "e285", "labels": ["fear", "contempt"], "primary": "fear"}
+{"id": "e286", "labels": ["love", "sadness"], "primary": "love"}
+{"id": "e287", "labels": ["sadness", "love", "fear"], "primary": "sadness"}
+{"id": "e288", "labels": ["sadness", "fear"], "primary": "sadness"}
+{"id": "e289", "labels": ["contempt", "frustration"], "primary": "contempt"}
+{"id": "e290", "labels": ["anger", "contempt", "sadness"], "primary": "anger"}
+{"id": "e291", "labels": ["sadness", "surprise", "fear"], "primary": "sadness"}
+{"id": "e292", "labels": ["fear", "love", "sadness"], "primary": "fear"}
+{"id": "e293", "labels": ["fear", "sadness", "love"], "primary": "fear"}
+{"id": "e294", "labels": ["sadness", "love"], "primary": "sadness"}
+{"id": "e295", "labels": ["anger", "frustration"], "primary": "anger"}
+{"id": "e296", "labels": ["joy", "anger"], "primary": "joy"}
+{"id": "e297", "labels": ["joy", "sadness"], "primary": "joy"}
+{"id": "e298", "labels": ["anger", "sadness", "joy"], "primary": "anger"}
+{"id": "e299", "labels": ["fear", "sadness"], "primary": "fear"}
+{"id": "e300", "labels": ["joy", "surprise"], "primary": "joy"}
+{"id": "e301", "labels": ["anger", "frustration", "sadness"], "primary": "anger"}
+{"id": "e302", "labels": ["frustration", "joy"], "primary": "frustration"}
+{"id": "e303", "labels": ["frustration", "sadness", "surprise"], "primary": "frustration"}
+{"id": "e304", "labels": ["anger", "frustration", "sadness"], "primary": "anger"}
+{"id": "e305", "labels": ["frustration", "joy", "love"], "primary": "frustration"}
+{"id": "e306", "labels": ["joy", "love"], "primary": "joy"}
+{"id": "e307", "labels": ["joy", "contempt", "frustration"], "primary": "joy"}
+{"id": "e308", "labels": ["contempt", "frustration", "joy"], "primary": "contempt"}
+{"id": "e309", "labels": ["frustration", "contempt", "anger"], "primary": "frustration"}
+{"id": "e310", "labels": ["contempt", "joy", "anger"], "primary": "contempt"}
+{"id": "e311", "labels": ["love", "joy", "contempt"], "primary": "love"}
+{"id": "e312", "labels": ["fear", "anger", "sadness"], "primary": "fear"}
+{"id": "e313", "labels": ["sadness", "anger", "fear"], "primary": "sadness"}
+{"id": "e314", "labels": ["anger", "contempt", "joy", "sadness"], "primary": "anger"}
+{"id": "e315", "labels": ["joy", "contempt", "love"], "primary": "joy"}
+{"id": "e316", "labels": ["sadness", "disgust", "frustration"], "primary": "sadness"}
+{"id": "e317", "labels": ["sadness", "fear", "frustration"], "primary": "sadness"}
+{"id": "e318", "labels": ["frustration", "sadness"], "primary": "frustration"}
+{"id": "e319", "labels": ["sadness", "anger", "frustration"], "primary": "sadness"}
+{"id": "e320", "labels": ["frustration", "fear"], "primary": "frustration"}
+{"id": "e321", "labels": ["fear", "anger", "contempt"], "primary": "fear"}
+{"id": "e322", "labels": ["anger", "sadness", "frustration"], "primary": "anger"}
+{"id": "e323", "labels": ["sadness", "contempt", "joy"], "primary": "sadness"}
+{"id": "e324", "labels": ["anger", "contempt", "disgust"], "primary": "anger"}
+{"id": "e325", "labels": ["sadness", "fear"], "primary": "sadness"}
+{"id": "e326", "labels": ["sadness", "fear", "love"], "primary": "sadness"}
+{"id": "e327", "labels": ["frustration", "sadness", "anger"], "primary": "frustration"}
+{"id": "e328", "labels": ["joy", "frustration"], "primary": "joy"}
+{"id": "e329", "labels": ["joy", "sadness", "contempt"], "primary": "joy"}
+{"id": "e330", "labels": ["sadness", "love", "contempt"], "primary": "sadness"}
+{"id": "e331", "labels": ["joy", "love", "contempt"], "primary": "joy"}
+{"id": "e332", "labels": ["love", "frustration", "fear"], "primary": "love"}
+{"id": "e333", "labels": ["sadness", "joy"], "primary": "sadness"}
+{"id": "e334", "labels": ["anger", "joy"], "primary": "anger"}
+{"id": "e335", "labels": ["joy"], "primary": "joy"}
+{"id": "e336", "labels": ["contempt", "sadness", "frustration"], "primary": "contempt"}
+{"id": "e337", "labels": ["sadness", "anger"], "primary": "sadness"}
+{"id": "e338", "labels": ["love", "sadness"], "primary": "love"}
+{"id": "e339", "labels": ["fear", "sadness"], "primary": "fear"}
+{"id": "e340", "labels": ["contempt", "anger", "love"], "primary": "contempt"}
+{"id": "e341", "labels": ["love", "sadness", "fear"], "primary": "love"}
+{"id": "e342", "labels": ["joy", "sadness", "love"], "primary": "joy"}
+{"id": "e343", "labels": ["love", "joy", "fear"], "primary": "love"}
+{"id": "e344", "labels": ["love", "fear", "sadness"], "primary": "love"}
+{"id": "e345", "labels": ["sadness", "love", "fear"], "primary": "sadness"}
+{"id": "e346", "labels": ["sadness", "surprise"], "primary": "sadness"}
+{"id": "e347", "labels": ["joy", "sadness", "fear"], "primary": "joy"}
+{"id": "e348", "labels": ["fear", "surprise", "contempt"], "primary": "fear"}
+{"id": "e349", "labels": ["fear", "contempt", "anger"], "primary": "fear"}
+{"id": "e350", "labels": ["fear", "contempt"], "primary": "fear"}
+{"id": "e351", "labels": ["joy", "frustration"], "primary": "joy"}
+{"id": "e352", "labels": ["joy", "fear"], "primary": "joy"}
+{"id": "e353", "labels": ["fear", "surprise"], "primary": "fear"}
+{"id": "e354", "labels": ["joy", "contempt"], "primary": "joy"}
+{"id": "e355", "labels": ["anger", "joy"], "primary": "anger"}
+{"id": "e356", "labels": ["joy", "anger", "contempt"], "primary": "joy"}
+{"id": "e357", "labels": ["contempt", "fear"], "primary": "contempt"}
+{"id": "e358", "labels": ["fear", "joy", "surprise"], "primary": "fear"}
+{"id": "e359", "labels": ["frustration", "sadness", "fear"], "primary": "frustration"}
+{"id": "e360", "labels": ["joy", "surprise"], "primary": "joy"}
+{"id": "e361", "labels": ["joy", "love"], "primary": "joy"}
+{"id": "e362", "labels": ["joy", "love", "surprise"], "primary": "joy"}
+{"id": "e363", "labels": ["joy", "love"], "primary": "joy"}
+{"id": "e364", "labels": ["fear", "love", "sadness"], "primary": "fear"}
+{"id": "e365", "labels": ["anger", "sadness", "fear"], "primary": "anger"}
+{"id": "e366", "labels": ["fear", "sadness", "gratitude"], "primary": "fear"}
+{"id": "e367", "labels": ["fear", "sadness"], "primary": "fear"}
+{"id": "e368", "labels": ["sadness", "frustration"], "primary": "sadness"}
+{"id": "e369", "labels": ["gratitude", "love", "sadness"], "primary": "gratitude"}
+{"id": "e370", "labels": ["joy", "surprise"], "primary": "joy"}
+{"id": "e371", "labels": ["love", "anger", "joy"], "primary": "love"}
+{"id": "e372", "labels": ["frustration", "anger", "contempt"], "primary": "frustration"}
+{"id": "e373", "labels": ["joy", "love", "sadness"], "primary": "joy"}
+{"id": "e374", "labels": ["anger", "contempt", "joy"], "primary": "anger"}
+{"id": "e375", "labels": ["contempt", "joy", "frustration"], "primary": "contempt"}
+{"id": "e376", "labels": ["joy", "love"], "primary": "joy"}
+{"id": "e377", "labels": ["frustration", "anger", "sadness"], "primary": "frustration"}
+{"id": "e378", "labels": ["anger", "sadness", "contempt"], "primary": "anger"}
+{"id": "e379", "labels": ["sadness", "contempt", "anger"], "primary": "sadness"}
+{"id": "e380", "labels": ["sadness", "frustration"], "primary": "sadness"}
+{"id": "e381", "labels": ["fear", "sadness", "joy"], "primary": "fear"}
+{"id": "e382", "labels": ["joy", "love", "fear"], "primary": "joy"}
+{"id": "e383", "labels": ["joy", "fear", "surprise"], "primary": "joy"}
+{"id": "e384", "labels": ["sadness", "fear", "surprise"], "primary": "sadness"}
+{"id": "e385", "labels": ["love", "sadness", "fear"], "primary": "love"}
+{"id": "e386", "labels": ["joy", "contempt"], "primary": "joy"}
+{"id": "e387", "labels": ["contempt", "frustration", "sadness"], "primary": "contempt"}
+{"id": "e388", "labels": ["fear", "sadness"], "primary": "fear"}
+{"id": "e389", "labels": ["sadness", "fear", "frustration"], "primary": "sadness"}
+{"id": "e390", "labels": ["anger", "fear", "contempt"], "primary": "anger"}
+{"id": "e391", "labels": ["surprise", "fear", "joy"], "primary": "surprise"}
+{"id": "e392", "labels": ["sadness", "anger", "joy"], "primary": "sadness"}
+{"id": "e393", "labels": ["love", "joy", "fear"], "primary": "love"}
+{"id": "e394", "labels": ["sadness", "love", "anger"], "primary": "sadness"}
+{"id": "e395", "labels": ["anger", "fear", "joy"], "primary": "anger"}
+{"id": "e396", "labels": ["sadness", "fear", "surprise"], "primary": "sadness"}
+{"id": "e397", "labels": ["sadness", "anger"], "primary": "sadness"}
+{"id": "e398", "labels": ["sadness", "anger", "gratitude"], "primary": "sadness"}
+{"id": "e399", "labels": ["sadness", "anger", "fear"], "primary": "sadness"}
+{"id": "e400", "labels": ["anger", "contempt", "fear"], "primary": "anger"}
+{"id": "e401", "labels": ["contempt", "disgust", "sadness"], "primary": "contempt"}
+{"id": "e402", "labels": ["sadness", "anger", "surprise"], "primary": "sadness"}
+{"id": "e403", "labels": ["anger", "surprise", "joy"], "primary": "anger"}
+{"id": "e404", "labels": ["love", "joy", "sadness"], "primary": "love"}
+{"id": "e405", "labels": ["love", "joy", "sadness"], "primary": "love"}
+{"id": "e406", "labels": ["fear", "joy"], "primary": "fear"}
+{"id": "e407", "labels": ["joy", "surprise"], "primary": "joy"}
+{"id": "e408", "labels": ["joy", "love"], "primary": "joy"}
+{"id": "e409", "labels": ["fear", "love"], "primary": "fear"}
+{"id": "e410", "labels": ["sadness", "fear", "anger"], "primary": "sadness"}
+{"id": "e411", "labels": ["fear", "love", "surprise"], "primary": "fear"}
+{"id": "e412", "labels": ["love", "fear"], "primary": "love"}
+{"id": "e413", "labels": ["joy", "sadness", "disgust"], "primary": "joy"}
+{"id": "e414", "labels": ["frustration", "surprise"], "primary": "frustration"}
+{"id": "e415", "labels": ["contempt", "love", "surprise"], "primary": "contempt"}
+{"id": "e416", "labels": ["sadness", "frustration", "love"], "primary": "sadness"}
+{"id": "e417", "labels": ["contempt", "sadness"], "primary": "contempt"}
+{"id": "e418", "labels": ["surprise", "contempt"], "primary": "surprise"}
+{"id": "e419", "labels": ["love", "joy", "fear"], "primary": "love"}
+{"id": "e420", "labels": ["frustration", "anger", "love"], "primary": "frustration"}
+{"id": "e421", "labels": ["sadness", "love", "frustration"], "primary": "sadness"}
+{"id": "e422", "labels": ["contempt", "disgust"], "primary": "contempt"}
+{"id": "e423", "labels": ["love", "frustration", "joy"], "primary": "love"}
+{"id": "e424", "labels": ["sadness", "love", "fear"], "primary": "sadness"}
+{"id": "e425", "labels": ["frustration", "fear", "sadness"], "primary": "frustration"}
+{"id": "e426", "labels": ["sadness", "love", "fear"], "primary": "sadness"}
+{"id": "e427", "labels": ["fear", "anger", "joy"], "primary": "fear"}
+{"id": "e428", "labels": ["disgust", "contempt"], "primary": "disgust"}
+{"id": "e429", "labels": ["sadness", "joy", "anger"], "primary": "sadness"}
+{"id": "e430", "labels": ["frustration", "sadness", "anger"], "primary": "frustration"}
+{"id": "e431", "labels": ["joy", "fear", "love"], "primary": "joy"}
+{"id": "e432", "labels": ["anger", "contempt"], "primary": "anger"}
+{"id": "e433", "labels": ["joy", "frustration"], "primary": "joy"}
+{"id": "e434", "labels": ["joy", "sadness", "surprise"], "primary": "joy"}
+{"id": "e435", "labels": ["fear", "joy", "love"], "primary": "fear"}
+{"id": "e436", "labels": ["love", "joy", "anger"], "primary": "love"}
+{"id": "e437", "labels": ["frustration", "fear"], "primary": "frustration"}
+{"id": "e438", "labels": ["sadness", "fear", "love"], "primary": "sadness"}
+{"id": "e439", "labels": ["frustration", "love", "anger"], "primary": "frustration"}
+{"id": "e440", "labels": ["love", "joy", "gratitude"], "primary": "love"}
+{"id": "e441", "labels": ["love", "frustration"], "primary": "love"}
+{"id": "e442", "labels": ["frustration", "love", "sadness"], "primary": "frustration"}
+{"id": "e443", "labels": ["surprise", "fear"], "primary": "surprise"}
+{"id": "e444", "labels": ["frustration", "love", "disgust"], "primary": "frustration"}
+{"id": "e445", "labels": ["frustration", "disgust", "joy"], "primary": "frustration"}
+{"id": "e446", "labels": ["sadness", "fear", "love"], "primary": "sadness"}
+{"id": "e447", "labels": ["fear", "contempt"], "primary": "fear"}
+{"id": "e448", "labels": ["joy", "fear", "surprise"], "primary": "joy"}
+{"id": "e449", "labels": ["joy", "contempt"], "primary": "joy"}
+{"id": "e450", "labels": ["sadness", "fear"], "primary": "sadness"}
+{"id": "e451", "labels": ["joy", "contempt"], "primary": "joy"}
+{"id": "e452", "labels": ["love", "joy", "sadness"], "primary": "love"}
+{"id": "e453", "labels": ["anger", "sadness"], "primary": "anger"}
+{"id": "e454", "labels": ["love", "sadness", "surprise"], "primary": "love"}
+{"id": "e455", "labels": ["fear", "anger", "contempt"], "primary": "fear"}
+{"id": "e456", "labels": ["sadness", "fear", "gratitude"], "primary": "sadness"}
+{"id": "e457", "labels": ["joy", "surprise"], "primary": "joy"}
+{"id": "e458", "labels": ["sadness", "fear", "joy"], "primary": "sadness"}
+{"id": "e459", "labels": ["sadness", "love", "anger"], "primary": "sadness"}
+{"id": "e460", "labels": ["anger", "joy", "fear"], "primary": "anger"}
+{"id": "e461", "labels": ["sadness", "joy"], "primary": "sadness"}
+{"id": "e462", "labels": ["anger", "fear"], "primary": "anger"}
+{"id": "e463", "labels": ["love", "sadness", "fear"], "primary": "love"}
+{"id": "e464", "labels": ["fear", "anger", "joy"], "primary": "fear"}
+{"id": "e465", "labels": ["joy", "sadness", "love"], "primary": "joy"}
+{"id": "e466", "labels": ["fear", "sadness", "anger"], "primary": "fear"}
+{"id": "e467", "labels": ["fear", "love", "joy"], "primary": "fear"}
+{"id": "e468", "labels": ["sadness", "anger"], "primary": "sadness"}
+{"id": "e469", "labels": ["joy", "fear", "love"], "primary": "joy"}
+{"id": "e470", "labels": ["sadness", "anger", "fear"], "primary": "sadness"}
+{"id": "e471", "labels": ["joy", "surprise"], "primary": "joy"}
+{"id": "e472", "labels": ["sadness", "joy", "love"], "primary": "sadness"}
+{"id": "e473", "labels": ["sadness", "surprise"], "primary": "sadness"}
+{"id": "e474", "labels": ["joy", "surprise"], "primary": "joy"}
+{"id": "e475", "labels": ["sadness", "love", "joy"], "primary": "sadness"}
+{"id": "e476", "labels": ["sadness", "gratitude", "fear"], "primary": "sadness"}
+{"id": "e477", "labels": ["surprise", "joy"], "primary": "surprise"}
+{"id": "e478", "labels": ["sadness", "love", "joy"], "primary": "sadness"}
+{"id": "e479", "labels": ["joy", "sadness", "love"], "primary": "joy"}
+{"id": "e480", "labels": ["love", "joy"], "primary": "love"}
+{"id": "e481", "labels": ["fear", "anger", "contempt"], "primary": "fear"}
+{"id": "e482", "labels": ["joy", "surprise", "contempt"], "primary": "joy"}
+{"id": "e483", "labels": ["fear", "sadness"], "primary": "fear"}
+{"id": "e484", "labels": ["fear", "contempt", "anger"], "primary": "fear"}
+{"id": "e485", "labels": ["fear", "sadness", "surprise"], "primary": "fear"}
+{"id": "e486", "labels": ["joy", "sadness", "gratitude"], "primary": "joy"}
+{"id": "e487", "labels": ["anger", "fear", "contempt"], "primary": "anger"}
+{"id": "e488", "labels": ["anger", "fear", "contempt"], "primary": "anger"}
+{"id": "e489", "labels": ["sadness", "joy", "love"], "primary": "sadness"}
+{"id": "e490", "labels": ["sadness", "fear", "love"], "primary": "sadness"}
+{"id": "e491", "labels": ["joy", "love", "surprise"], "primary": "joy"}
+{"id": "e492", "labels": ["sadness", "anger", "contempt"], "primary": "sadness"}
+{"id": "e493", "labels": ["joy", "surprise"], "primary": "joy"}
+{"id": "e494", "labels": ["love", "sadness", "joy"], "primary": "love"}
+{"id": "e495", "labels": ["sadness", "love", "fear"], "primary": "sadness"}
+{"id": "e496", "labels": ["surprise", "joy"], "primary": "surprise"}
+{"id": "e497", "labels": ["surprise", "joy", "disgust"], "primary": "surprise"}
+{"id": "e498", "labels": ["sadness", "fear"], "primary": "sadness"}
+{"id": "e499", "labels": ["love", "anger", "joy"], "primary": "love"}
+{"id": "e500", "labels": ["neutral"], "primary": "neutral"}

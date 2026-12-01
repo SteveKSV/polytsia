@@ -1,0 +1,34 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# моделі та великі файли (не потрібні для відтворення, GitHub не приймає файли > 100 МБ)
+models/
+*.safetensors
+*.bin
+*.pt
+ukrainian_literature_full.csv
+**/Experiments/src/
+
+# .NET
+**/bin/
+**/obj/
+*.user
+.vs/
+**/appsettings.Development.json
+
+# React / Node
+**/node_modules/
+**/build/
+**/dist/
+.env
+.env.*
+
+# системне
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

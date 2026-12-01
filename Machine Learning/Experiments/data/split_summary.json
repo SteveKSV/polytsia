@@ -1,0 +1,105 @@
+{
+ "train": {
+  "n": 439,
+  "by_src": {
+   "bruk": 104,
+   "eltec": 335
+  },
+  "works": 102,
+  "words_mean": 396,
+  "primary": {
+   "sadness": 105,
+   "neutral": 22,
+   "gratitude": 5,
+   "joy": 61,
+   "surprise": 16,
+   "contempt": 31,
+   "fear": 68,
+   "disgust": 9,
+   "anger": 43,
+   "love": 46,
+   "frustration": 33
+  },
+  "labels": {
+   "sadness": 198,
+   "neutral": 22,
+   "frustration": 63,
+   "gratitude": 18,
+   "joy": 150,
+   "love": 131,
+   "surprise": 68,
+   "contempt": 111,
+   "fear": 154,
+   "disgust": 26,
+   "anger": 115
+  }
+ },
+ "dev": {
+  "n": 70,
+  "by_src": {
+   "bruk": 15,
+   "eltec": 55
+  },
+  "works": 10,
+  "words_mean": 406,
+  "primary": {
+   "fear": 13,
+   "sadness": 13,
+   "disgust": 1,
+   "contempt": 6,
+   "neutral": 1,
+   "joy": 14,
+   "anger": 8,
+   "frustration": 3,
+   "surprise": 3,
+   "love": 8
+  },
+  "labels": {
+   "fear": 28,
+   "sadness": 26,
+   "contempt": 27,
+   "disgust": 7,
+   "surprise": 15,
+   "neutral": 1,
+   "joy": 22,
+   "anger": 18,
+   "frustration": 9,
+   "love": 16,
+   "gratitude": 1
+  }
+ },
+ "test": {
+  "n": 140,
+  "by_src": {
+   "bruk": 30,
+   "eltec": 110
+  },
+  "works": 17,
+  "words_mean": 406,
+  "primary": {
+   "frustration": 8,
+   "neutral": 5,
+   "surprise": 8,
+   "sadness": 30,
+   "gratitude": 3,
+   "fear": 13,
+   "joy": 28,
+   "love": 19,
+   "anger": 12,
+   "contempt": 14
+  },
+  "labels": {
+   "frustration": 24,
+   "sadness": 66,
+   "neutral": 5,
+   "joy": 58,
+   "surprise": 23,
+   "love": 42,
+   "gratitude": 6,
+   "fear": 42,
+   "anger": 25,
+   "contempt": 35,
+   "disgust": 3
+  }
+ }
+}

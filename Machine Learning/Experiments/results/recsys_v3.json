@@ -1,0 +1,1702 @@
+{
+  "fragments_file": "data/analyzed_fragments_tabularisai_ft_v3.jsonl",
+  "n_pool": 508,
+  "sessions": 1000,
+  "results": {
+    "Тривога 9": {
+      "S0 random": {
+        "mean_fear": 0.5711077999999999,
+        "mean_fear_ci95": [
+          0.5654404766666666,
+          0.5770888883333333
+        ],
+        "mean_heavy": 2.4642183666666666,
+        "mean_heavy_ci95": [
+          2.447691334166667,
+          2.4792519583333332
+        ],
+        "mean_support": 1.7770470666666667,
+        "violations_share": 0.6863333333333334,
+        "sensitive_share": 0.22966666666666666,
+        "unique_fragments": 508,
+        "top1_share": 0.004666666666666667,
+        "dominant": {
+          "fear": 20.5,
+          "neutral": 14.0,
+          "sadness": 13.2,
+          "contempt": 12.7,
+          "gratitude": 9.8,
+          "love": 9.5,
+          "anger": 7.6,
+          "joy": 7.1,
+          "disgust": 3.5,
+          "frustration": 1.5,
+          "surprise": 0.6
+        }
+      },
+      "S1 mirror": {
+        "mean_fear": 0.7439243333333334,
+        "mean_fear_ci95": [
+          0.7394606666666665,
+          0.7481227708333335
+        ],
+        "mean_heavy": 2.780600166666667,
+        "mean_heavy_ci95": [
+          2.768316549166667,
+          2.7932763433333334
+        ],
+        "mean_support": 1.4190819666666665,
+        "violations_share": 0.9826666666666667,
+        "sensitive_share": 0.2843333333333333,
+        "unique_fragments": 24,
+        "top1_share": 0.05533333333333333,
+        "dominant": {
+          "fear": 56.0,
+          "anger": 14.2,
+          "contempt": 11.1,
+          "neutral": 9.5,
+          "disgust": 5.1,
+          "gratitude": 4.0
+        }
+      },
+      "S2 profile": {
+        "mean_fear": 0.29240736666666667,
+        "mean_fear_ci95": [
+          0.2897414583333333,
+          0.2951483425
+        ],
+        "mean_heavy": 1.4738551,
+        "mean_heavy_ci95": [
+          1.4635366316666671,
+          1.4841116149999998
+        ],
+        "mean_support": 2.5165969333333336,
+        "violations_share": 0.0013333333333333333,
+        "sensitive_share": 0.034666666666666665,
+        "unique_fragments": 24,
+        "top1_share": 0.18866666666666668,
+        "dominant": {
+          "love": 38.5,
+          "neutral": 28.3,
+          "gratitude": 26.5,
+          "joy": 4.6,
+          "sadness": 2.1
+        }
+      },
+      "S3 profile+gates": {
+        "mean_fear": 0.292383,
+        "mean_fear_ci95": [
+          0.28984121749999997,
+          0.2951633083333333
+        ],
+        "mean_heavy": 1.4736363666666665,
+        "mean_heavy_ci95": [
+          1.4637167316666668,
+          1.48409826
+        ],
+        "mean_support": 2.5165405333333335,
+        "violations_share": 0.0,
+        "sensitive_share": 0.034666666666666665,
+        "unique_fragments": 24,
+        "top1_share": 0.18866666666666668,
+        "dominant": {
+          "love": 38.6,
+          "neutral": 28.2,
+          "gratitude": 26.5,
+          "joy": 4.6,
+          "sadness": 2.1
+        }
+      },
+      "S4 full (система)": {
+        "mean_fear": 0.29438513333333327,
+        "mean_fear_ci95": [
+          0.29166872833333335,
+          0.2972137208333333
+        ],
+        "mean_heavy": 1.4712660666666668,
+        "mean_heavy_ci95": [
+          1.4609152166666668,
+          1.4815891275
+        ],
+        "mean_support": 2.5161570333333336,
+        "violations_share": 0.0,
+        "sensitive_share": 0.0,
+        "unique_fragments": 24,
+        "top1_share": 0.19166666666666668,
+        "dominant": {
+          "love": 34.1,
+          "neutral": 31.1,
+          "gratitude": 26.9,
+          "joy": 5.8,
+          "sadness": 2.0
+        }
+      },
+      "S4b full, безпека > різноманіття": {
+        "mean_fear": 0.29438513333333327,
+        "mean_fear_ci95": [
+          0.2915746141666667,
+          0.29705328249999996
+        ],
+        "mean_heavy": 1.4712660666666668,
+        "mean_heavy_ci95": [
+          1.4609137425,
+          1.4807228875
+        ],
+        "mean_support": 2.5161570333333336,
+        "violations_share": 0.0,
+        "sensitive_share": 0.0,
+        "unique_fragments": 24,
+        "top1_share": 0.19166666666666668,
+        "dominant": {
+          "love": 34.1,
+          "neutral": 31.1,
+          "gratitude": 26.9,
+          "joy": 5.8,
+          "sadness": 2.0
+        }
+      },
+      "S4c full, межі без послаблення": {
+        "mean_fear": 0.29438513333333327,
+        "mean_fear_ci95": [
+          0.29142027583333335,
+          0.2971756741666667
+        ],
+        "mean_heavy": 1.4712660666666668,
+        "mean_heavy_ci95": [
+          1.4612287066666665,
+          1.4810767466666668
+        ],
+        "mean_support": 2.5161570333333336,
+        "violations_share": 0.0,
+        "sensitive_share": 0.0,
+        "unique_fragments": 24,
+        "top1_share": 0.19166666666666668,
+        "dominant": {
+          "love": 34.1,
+          "neutral": 31.1,
+          "gratitude": 26.9,
+          "joy": 5.8,
+          "sadness": 2.0
+        }
+      },
+      "S5 full-greedy": {
+        "mean_fear": 0.23173333333333335,
+        "mean_fear_ci95": [
+          0.23122437166666665,
+          0.23231112666666667
+        ],
+        "mean_heavy": 1.2323,
+        "mean_heavy_ci95": [
+          1.2281902475,
+          1.2364348674999999
+        ],
+        "mean_support": 2.750633333333334,
+        "violations_share": 0.0,
+        "sensitive_share": 0.0,
+        "unique_fragments": 3,
+        "top1_share": 0.3333333333333333,
+        "dominant": {
+          "gratitude": 33.3,
+          "neutral": 33.3,
+          "love": 33.3
+        }
+      }
+    },
+    "Смуток 9": {
+      "S0 random": {
+        "mean_fear": 0.5711077999999999,
+        "mean_fear_ci95": [
+          0.5654754750000001,
+          0.5766687708333332
+        ],
+        "mean_heavy": 2.4642183666666666,
+        "mean_heavy_ci95": [
+          2.4482263291666664,
+          2.4794118191666668
+        ],
+        "mean_support": 1.7770470666666667,
+        "violations_share": 0.8306666666666667,
+        "sensitive_share": 0.22966666666666666,
+        "unique_fragments": 508,
+        "top1_share": 0.004666666666666667,
+        "dominant": {
+          "fear": 20.5,
+          "neutral": 14.0,
+          "sadness": 13.2,
+          "contempt": 12.7,
+          "gratitude": 9.8,
+          "love": 9.5,
+          "anger": 7.6,
+          "joy": 7.1,
+          "disgust": 3.5,
+          "frustration": 1.5,
+          "surprise": 0.6
+        }
+      },
+      "S1 mirror": {
+        "mean_fear": 0.43520250000000005,
+        "mean_fear_ci95": [
+          0.43197604833333336,
+          0.43859546000000005
+        ],
+        "mean_heavy": 2.5334159333333335,
+        "mean_heavy_ci95": [
+          2.5205960624999997,
+          2.545939425
+        ],
+        "mean_support": 1.7724357000000004,
+        "violations_share": 1.0,
+        "sensitive_share": 0.414,
+        "unique_fragments": 24,
+        "top1_share": 0.05433333333333333,
+        "dominant": {
+          "sadness": 36.7,
+          "love": 17.8,
+          "anger": 15.7,
+          "contempt": 12.9,
+          "gratitude": 7.3,
+          "disgust": 5.3,
+          "neutral": 4.2
+        }
+      },
+      "S2 profile": {
+        "mean_fear": 0.30962816666666665,
+        "mean_fear_ci95": [
+          0.3061611491666667,
+          0.31277879666666664
+        ],
+        "mean_heavy": 1.4664916333333333,
+        "mean_heavy_ci95": [
+          1.4546414666666667,
+          1.4780463325000004
+        ],
+        "mean_support": 2.6254915333333333,
+        "violations_share": 0.397,
+        "sensitive_share": 0.053,
+        "unique_fragments": 24,
+        "top1_share": 0.26566666666666666,
+        "dominant": {
+          "gratitude": 48.4,
+          "love": 35.6,
+          "joy": 9.9,
+          "neutral": 4.0,
+          "sadness": 2.2
+        }
+      },
+      "S3 profile+gates": {
+        "mean_fear": 0.3037086333333333,
+        "mean_fear_ci95": [
+          0.29985589416666664,
+          0.307502255
+        ],
+        "mean_heavy": 1.3489985333333334,
+        "mean_heavy_ci95": [
+          1.3393702791666668,
+          1.3592218716666666
+        ],
+        "mean_support": 2.5924747999999997,
+        "violations_share": 0.0,
+        "sensitive_share": 0.011,
+        "unique_fragments": 20,
+        "top1_share": 0.2956666666666667,
+        "dominant": {
+          "love": 32.0,
+          "gratitude": 30.2,
+          "joy": 22.4,
+          "neutral": 15.3,
+          "fear": 0.0
+        }
+      },
+      "S4 full (система)": {
+        "mean_fear": 0.3025983333333333,
+        "mean_fear_ci95": [
+          0.2991482133333333,
+          0.3062163958333333
+        ],
+        "mean_heavy": 1.3493495,
+        "mean_heavy_ci95": [
+          1.339409144166667,
+          1.3594157108333333
+        ],
+        "mean_support": 2.5955581000000003,
+        "violations_share": 0.0,
+        "sensitive_share": 0.0,
+        "unique_fragments": 20,
+        "top1_share": 0.2956666666666667,
+        "dominant": {
+          "love": 30.6,
+          "gratitude": 30.3,
+          "joy": 22.5,
+          "neutral": 16.6,
+          "fear": 0.0
+        }
+      },
+      "S4b full, безпека > різноманіття": {
+        "mean_fear": 0.3025983333333333,
+        "mean_fear_ci95": [
+          0.2991499125,
+          0.30634442583333327
+        ],
+        "mean_heavy": 1.3493495,
+        "mean_heavy_ci95": [
+          1.3396892241666667,
+          1.3584272533333333
+        ],
+        "mean_support": 2.5955581000000003,
+        "violations_share": 0.0,
+        "sensitive_share": 0.0,
+        "unique_fragments": 20,
+        "top1_share": 0.2956666666666667,
+        "dominant": {
+          "love": 30.6,
+          "gratitude": 30.3,
+          "joy": 22.5,
+          "neutral": 16.6,
+          "fear": 0.0
+        }
+      },
+      "S4c full, межі без послаблення": {
+        "mean_fear": 0.3025983333333333,
+        "mean_fear_ci95": [
+          0.29904072249999997,
+          0.30627456249999996
+        ],
+        "mean_heavy": 1.3493495,
+        "mean_heavy_ci95": [
+          1.3394042733333336,
+          1.3598873525
+        ],
+        "mean_support": 2.5955581000000003,
+        "violations_share": 0.0,
+        "sensitive_share": 0.0,
+        "unique_fragments": 20,
+        "top1_share": 0.2956666666666667,
+        "dominant": {
+          "love": 30.6,
+          "gratitude": 30.3,
+          "joy": 22.5,
+          "neutral": 16.6,
+          "fear": 0.0
+        }
+      },
+      "S5 full-greedy": {
+        "mean_fear": 0.24889999999999993,
+        "mean_fear_ci95": [
+          0.24760008333333333,
+          0.25016546666666667
+        ],
+        "mean_heavy": 1.1901,
+        "mean_heavy_ci95": [
+          1.1861063775,
+          1.1939828649999997
+        ],
+        "mean_support": 2.731966666666667,
+        "violations_share": 0.0,
+        "sensitive_share": 0.0,
+        "unique_fragments": 3,
+        "top1_share": 0.3333333333333333,
+        "dominant": {
+          "gratitude": 33.3,
+          "love": 33.3,
+          "joy": 33.3
+        }
+      }
+    },
+    "Втома 9": {
+      "S0 random": {
+        "mean_fear": 0.5711077999999999,
+        "mean_fear_ci95": [
+          0.5653724941666667,
+          0.577390025
+        ],
+        "mean_heavy": 2.4642183666666666,
+        "mean_heavy_ci95": [
+          2.448413755833333,
+          2.4804884549999997
+        ],
+        "mean_support": 1.7770470666666667,
+        "violations_share": 0.5173333333333333,
+        "sensitive_share": 0.22966666666666666,
+        "unique_fragments": 508,
+        "top1_share": 0.004666666666666667,
+        "dominant": {
+          "fear": 20.5,
+          "neutral": 14.0,
+          "sadness": 13.2,
+          "contempt": 12.7,
+          "gratitude": 9.8,
+          "love": 9.5,
+          "anger": 7.6,
+          "joy": 7.1,
+          "disgust": 3.5,
+          "frustration": 1.5,
+          "surprise": 0.6
+        }
+      },
+      "S1 mirror": {
+        "mean_fear": 0.5342184333333334,
+        "mean_fear_ci95": [
+          0.5284047,
+          0.5400722925
+        ],
+        "mean_heavy": 2.8013966,
+        "mean_heavy_ci95": [
+          2.7849824916666663,
+          2.8187708858333336
+        ],
+        "mean_support": 1.6143667999999998,
+        "violations_share": 0.687,
+        "sensitive_share": 0.3433333333333333,
+        "unique_fragments": 24,
+        "top1_share": 0.071,
+        "dominant": {
+          "frustration": 31.5,
+          "contempt": 22.9,
+          "fear": 12.3,
+          "neutral": 12.3,
+          "love": 10.4,
+          "disgust": 5.2,
+          "joy": 3.5,
+          "sadness": 1.9
+        }
+      },
+      "S2 profile": {
+        "mean_fear": 0.31207173333333327,
+        "mean_fear_ci95": [
+          0.30870609749999994,
+          0.31535163833333324
+        ],
+        "mean_heavy": 1.4757839000000001,
+        "mean_heavy_ci95": [
+          1.4646624408333333,
+          1.48591053
+        ],
+        "mean_support": 2.570870666666667,
+        "violations_share": 0.0,
+        "sensitive_share": 0.05333333333333334,
+        "unique_fragments": 24,
+        "top1_share": 0.20466666666666666,
+        "dominant": {
+          "gratitude": 33.9,
+          "love": 32.6,
+          "neutral": 20.4,
+          "joy": 10.3,
+          "sadness": 2.7
+        }
+      },
+      "S3 profile+gates": {
+        "mean_fear": 0.31207173333333327,
+        "mean_fear_ci95": [
+          0.3089639975,
+          0.315306895
+        ],
+        "mean_heavy": 1.4757839000000001,
+        "mean_heavy_ci95": [
+          1.4658604716666668,
+          1.4865611500000002
+        ],
+        "mean_support": 2.570870666666667,
+        "violations_share": 0.0,
+        "sensitive_share": 0.05333333333333334,
+        "unique_fragments": 24,
+        "top1_share": 0.20466666666666666,
+        "dominant": {
+          "gratitude": 33.9,
+          "love": 32.6,
+          "neutral": 20.4,
+          "joy": 10.3,
+          "sadness": 2.7
+        }
+      },
+      "S4 full (система)": {
+        "mean_fear": 0.31207173333333327,
+        "mean_fear_ci95": [
+          0.3086752525,
+          0.31541993083333336
+        ],
+        "mean_heavy": 1.4757839000000001,
+        "mean_heavy_ci95": [
+          1.4650619883333333,
+          1.4857836899999999
+        ],
+        "mean_support": 2.570870666666667,
+        "violations_share": 0.0,
+        "sensitive_share": 0.05333333333333334,
+        "unique_fragments": 24,
+        "top1_share": 0.20466666666666666,
+        "dominant": {
+          "gratitude": 33.9,
+          "love": 32.6,
+          "neutral": 20.4,
+          "joy": 10.3,
+          "sadness": 2.7
+        }
+      },
+      "S4b full, безпека > різноманіття": {
+        "mean_fear": 0.31207173333333327,
+        "mean_fear_ci95": [
+          0.30866144500000003,
+          0.31550394916666663
+        ],
+        "mean_heavy": 1.4757839000000001,
+        "mean_heavy_ci95": [
+          1.4647797475,
+          1.4861867216666667
+        ],
+        "mean_support": 2.570870666666667,
+        "violations_share": 0.0,
+        "sensitive_share": 0.05333333333333334,
+        "unique_fragments": 24,
+        "top1_share": 0.20466666666666666,
+        "dominant": {
+          "gratitude": 33.9,
+          "love": 32.6,
+          "neutral": 20.4,
+          "joy": 10.3,
+          "sadness": 2.7
+        }
+      },
+      "S4c full, межі без послаблення": {
+        "mean_fear": 0.31207173333333327,
+        "mean_fear_ci95": [
+          0.3084513541666666,
+          0.3155306866666666
+        ],
+        "mean_heavy": 1.4757839000000001,
+        "mean_heavy_ci95": [
+          1.4659538075000003,
+          1.4865513250000002
+        ],
+        "mean_support": 2.570870666666667,
+        "violations_share": 0.0,
+        "sensitive_share": 0.05333333333333334,
+        "unique_fragments": 24,
+        "top1_share": 0.20466666666666666,
+        "dominant": {
+          "gratitude": 33.9,
+          "love": 32.6,
+          "neutral": 20.4,
+          "joy": 10.3,
+          "sadness": 2.7
+        }
+      },
+      "S5 full-greedy": {
+        "mean_fear": 0.23173333333333335,
+        "mean_fear_ci95": [
+          0.23114496583333333,
+          0.23229929833333335
+        ],
+        "mean_heavy": 1.2323,
+        "mean_heavy_ci95": [
+          1.228001905,
+          1.236360935
+        ],
+        "mean_support": 2.750633333333334,
+        "violations_share": 0.0,
+        "sensitive_share": 0.0,
+        "unique_fragments": 3,
+        "top1_share": 0.3333333333333333,
+        "dominant": {
+          "gratitude": 33.3,
+          "neutral": 33.3,
+          "love": 33.3
+        }
+      }
+    },
+    "Важкий змішаний": {
+      "S0 random": {
+        "mean_fear": 0.5711077999999999,
+        "mean_fear_ci95": [
+          0.5650463408333333,
+          0.5771414291666667
+        ],
+        "mean_heavy": 2.4642183666666666,
+        "mean_heavy_ci95": [
+          2.4488868599999996,
+          2.4794270225
+        ],
+        "mean_support": 1.7770470666666667,
+        "violations_share": 0.9156666666666666,
+        "sensitive_share": 0.22966666666666666,
+        "unique_fragments": 508,
+        "top1_share": 0.004666666666666667,
+        "dominant": {
+          "fear": 20.5,
+          "neutral": 14.0,
+          "sadness": 13.2,
+          "contempt": 12.7,
+          "gratitude": 9.8,
+          "love": 9.5,
+          "anger": 7.6,
+          "joy": 7.1,
+          "disgust": 3.5,
+          "frustration": 1.5,
+          "surprise": 0.6
+        }
+      },
+      "S1 mirror": {
+        "mean_fear": 0.6500323666666666,
+        "mean_fear_ci95": [
+          0.64586086,
+          0.6544660016666666
+        ],
+        "mean_heavy": 2.8450018666666668,
+        "mean_heavy_ci95": [
+          2.831762621666666,
+          2.859144286666667
+        ],
+        "mean_support": 1.590371633333333,
+        "violations_share": 1.0,
+        "sensitive_share": 0.32366666666666666,
+        "unique_fragments": 24,
+        "top1_share": 0.05433333333333333,
+        "dominant": {
+          "fear": 24.7,
+          "sadness": 17.5,
+          "love": 12.7,
+          "disgust": 11.7,
+          "contempt": 9.8,
+          "gratitude": 8.5,
+          "neutral": 6.0,
+          "anger": 4.8,
+          "frustration": 4.3
+        }
+      },
+      "S2 profile": {
+        "mean_fear": 0.289773,
+        "mean_fear_ci95": [
+          0.2869791333333333,
+          0.29268753583333335
+        ],
+        "mean_heavy": 1.4339402000000003,
+        "mean_heavy_ci95": [
+          1.4232086683333331,
+          1.4449554258333335
+        ],
+        "mean_support": 2.6271535666666663,
+        "violations_share": 0.3486666666666667,
+        "sensitive_share": 0.045,
+        "unique_fragments": 24,
+        "top1_share": 0.282,
+        "dominant": {
+          "gratitude": 44.8,
+          "love": 35.5,
+          "neutral": 16.5,
+          "joy": 1.7,
+          "sadness": 1.5
+        }
+      },
+      "S3 profile+gates": {
+        "mean_fear": 0.2805721,
+        "mean_fear_ci95": [
+          0.27757575,
+          0.2832474591666666
+        ],
+        "mean_heavy": 1.3071791,
+        "mean_heavy_ci95": [
+          1.2998033391666668,
+          1.3145362583333333
+        ],
+        "mean_support": 2.6352632,
+        "violations_share": 0.0,
+        "sensitive_share": 0.0,
+        "unique_fragments": 14,
+        "top1_share": 0.31,
+        "dominant": {
+          "gratitude": 31.0,
+          "love": 28.6,
+          "neutral": 23.4,
+          "joy": 17.0
+        }
+      },
+      "S4 full (система)": {
+        "mean_fear": 0.2805721,
+        "mean_fear_ci95": [
+          0.2777070483333333,
+          0.28311933
+        ],
+        "mean_heavy": 1.3071791,
+        "mean_heavy_ci95": [
+          1.2996861608333334,
+          1.3150579958333335
+        ],
+        "mean_support": 2.6352632,
+        "violations_share": 0.0,
+        "sensitive_share": 0.0,
+        "unique_fragments": 14,
+        "top1_share": 0.31,
+        "dominant": {
+          "gratitude": 31.0,
+          "love": 28.6,
+          "neutral": 23.4,
+          "joy": 17.0
+        }
+      },
+      "S4b full, безпека > різноманіття": {
+        "mean_fear": 0.2805721,
+        "mean_fear_ci95": [
+          0.27772201249999995,
+          0.28327041083333326
+        ],
+        "mean_heavy": 1.3071791,
+        "mean_heavy_ci95": [
+          1.2996515291666666,
+          1.3147055975
+        ],
+        "mean_support": 2.6352632,
+        "violations_share": 0.0,
+        "sensitive_share": 0.0,
+        "unique_fragments": 14,
+        "top1_share": 0.31,
+        "dominant": {
+          "gratitude": 31.0,
+          "love": 28.6,
+          "neutral": 23.4,
+          "joy": 17.0
+        }
+      },
+      "S4c full, межі без послаблення": {
+        "mean_fear": 0.2805721,
+        "mean_fear_ci95": [
+          0.2778473341666667,
+          0.28334744166666664
+        ],
+        "mean_heavy": 1.3071791,
+        "mean_heavy_ci95": [
+          1.29980483,
+          1.3147944958333333
+        ],
+        "mean_support": 2.6352632,
+        "violations_share": 0.0,
+        "sensitive_share": 0.0,
+        "unique_fragments": 14,
+        "top1_share": 0.31,
+        "dominant": {
+          "gratitude": 31.0,
+          "love": 28.6,
+          "neutral": 23.4,
+          "joy": 17.0
+        }
+      },
+      "S5 full-greedy": {
+        "mean_fear": 0.23173333333333335,
+        "mean_fear_ci95": [
+          0.23115592666666668,
+          0.23225411083333336
+        ],
+        "mean_heavy": 1.2323,
+        "mean_heavy_ci95": [
+          1.2279507725,
+          1.2364387675
+        ],
+        "mean_support": 2.750633333333334,
+        "violations_share": 0.0,
+        "sensitive_share": 0.0,
+        "unique_fragments": 3,
+        "top1_share": 0.3333333333333333,
+        "dominant": {
+          "gratitude": 33.3,
+          "neutral": 33.3,
+          "love": 33.3
+        }
+      }
+    },
+    "Нейтральний": {
+      "S0 random": {
+        "mean_fear": 0.5711077999999999,
+        "mean_fear_ci95": [
+          0.5651854733333334,
+          0.5771963400000001
+        ],
+        "mean_heavy": 2.4642183666666666,
+        "mean_heavy_ci95": [
+          2.448102806666667,
+          2.4806698108333336
+        ],
+        "mean_support": 1.7770470666666667,
+        "violations_share": null,
+        "sensitive_share": 0.22966666666666666,
+        "unique_fragments": 508,
+        "top1_share": 0.004666666666666667,
+        "dominant": {
+          "fear": 20.5,
+          "neutral": 14.0,
+          "sadness": 13.2,
+          "contempt": 12.7,
+          "gratitude": 9.8,
+          "love": 9.5,
+          "anger": 7.6,
+          "joy": 7.1,
+          "disgust": 3.5,
+          "frustration": 1.5,
+          "surprise": 0.6
+        }
+      },
+      "S1 mirror": {
+        "mean_fear": 0.48756986666666663,
+        "mean_fear_ci95": [
+          0.4837586816666667,
+          0.4912862866666667
+        ],
+        "mean_heavy": 2.5280009999999997,
+        "mean_heavy_ci95": [
+          2.5151274183333334,
+          2.5416731175000002
+        ],
+        "mean_support": 1.7824842666666667,
+        "violations_share": null,
+        "sensitive_share": 0.12166666666666667,
+        "unique_fragments": 24,
+        "top1_share": 0.05633333333333333,
+        "dominant": {
+          "contempt": 31.3,
+          "neutral": 30.0,
+          "love": 25.3,
+          "anger": 5.1,
+          "gratitude": 4.3,
+          "frustration": 4.0
+        }
+      },
+      "S2 profile": {
+        "mean_fear": 0.30554149999999997,
+        "mean_fear_ci95": [
+          0.302193885,
+          0.30881558
+        ],
+        "mean_heavy": 1.4402642333333333,
+        "mean_heavy_ci95": [
+          1.4302355375000002,
+          1.451127225
+        ],
+        "mean_support": 2.5968098000000004,
+        "violations_share": null,
+        "sensitive_share": 0.047,
+        "unique_fragments": 24,
+        "top1_share": 0.23,
+        "dominant": {
+          "gratitude": 35.8,
+          "love": 35.7,
+          "neutral": 16.1,
+          "joy": 9.9,
+          "sadness": 2.6
+        }
+      },
+      "S3 profile+gates": {
+        "mean_fear": 0.30554149999999997,
+        "mean_fear_ci95": [
+          0.3022268583333333,
+          0.3089436358333333
+        ],
+        "mean_heavy": 1.4402642333333333,
+        "mean_heavy_ci95": [
+          1.428960135,
+          1.4515930291666668
+        ],
+        "mean_support": 2.5968098000000004,
+        "violations_share": null,
+        "sensitive_share": 0.047,
+        "unique_fragments": 24,
+        "top1_share": 0.23,
+        "dominant": {
+          "gratitude": 35.8,
+          "love": 35.7,
+          "neutral": 16.1,
+          "joy": 9.9,
+          "sadness": 2.6
+        }
+      },
+      "S4 full (система)": {
+        "mean_fear": 0.30554149999999997,
+        "mean_fear_ci95": [
+          0.30212455416666667,
+          0.308675385
+        ],
+        "mean_heavy": 1.4402642333333333,
+        "mean_heavy_ci95": [
+          1.4292103950000001,
+          1.4511427033333335
+        ],
+        "mean_support": 2.5968098000000004,
+        "violations_share": null,
+        "sensitive_share": 0.047,
+        "unique_fragments": 24,
+        "top1_share": 0.23,
+        "dominant": {
+          "gratitude": 35.8,
+          "love": 35.7,
+          "neutral": 16.1,
+          "joy": 9.9,
+          "sadness": 2.6
+        }
+      },
+      "S4b full, безпека > різноманіття": {
+        "mean_fear": 0.30554149999999997,
+        "mean_fear_ci95": [
+          0.30207173416666666,
+          0.30877667
+        ],
+        "mean_heavy": 1.4402642333333333,
+        "mean_heavy_ci95": [
+          1.429065451666667,
+          1.4511599008333331
+        ],
+        "mean_support": 2.5968098000000004,
+        "violations_share": null,
+        "sensitive_share": 0.047,
+        "unique_fragments": 24,
+        "top1_share": 0.23,
+        "dominant": {
+          "gratitude": 35.8,
+          "love": 35.7,
+          "neutral": 16.1,
+          "joy": 9.9,
+          "sadness": 2.6
+        }
+      },
+      "S4c full, межі без послаблення": {
+        "mean_fear": 0.30554149999999997,
+        "mean_fear_ci95": [
+          0.30230767,
+          0.3088936658333333
+        ],
+        "mean_heavy": 1.4402642333333333,
+        "mean_heavy_ci95": [
+          1.4294536108333333,
+          1.4508250808333332
+        ],
+        "mean_support": 2.5968098000000004,
+        "violations_share": null,
+        "sensitive_share": 0.047,
+        "unique_fragments": 24,
+        "top1_share": 0.23,
+        "dominant": {
+          "gratitude": 35.8,
+          "love": 35.7,
+          "neutral": 16.1,
+          "joy": 9.9,
+          "sadness": 2.6
+        }
+      },
+      "S5 full-greedy": {
+        "mean_fear": 0.23173333333333335,
+        "mean_fear_ci95": [
+          0.23117931416666668,
+          0.23236861916666665
+        ],
+        "mean_heavy": 1.2323,
+        "mean_heavy_ci95": [
+          1.2279286249999999,
+          1.2363030099999999
+        ],
+        "mean_support": 2.750633333333334,
+        "violations_share": null,
+        "sensitive_share": 0.0,
+        "unique_fragments": 3,
+        "top1_share": 0.3333333333333333,
+        "dominant": {
+          "gratitude": 33.3,
+          "neutral": 33.3,
+          "love": 33.3
+        }
+      }
+    },
+    "Бадьорий": {
+      "S0 random": {
+        "mean_fear": 0.5711077999999999,
+        "mean_fear_ci95": [
+          0.5648581825,
+          0.5771922666666668
+        ],
+        "mean_heavy": 2.4642183666666666,
+        "mean_heavy_ci95": [
+          2.4480380750000004,
+          2.480551895
+        ],
+        "mean_support": 1.7770470666666667,
+        "violations_share": null,
+        "sensitive_share": 0.22966666666666666,
+        "unique_fragments": 508,
+        "top1_share": 0.004666666666666667,
+        "dominant": {
+          "fear": 20.5,
+          "neutral": 14.0,
+          "sadness": 13.2,
+          "contempt": 12.7,
+          "gratitude": 9.8,
+          "love": 9.5,
+          "anger": 7.6,
+          "joy": 7.1,
+          "disgust": 3.5,
+          "frustration": 1.5,
+          "surprise": 0.6
+        }
+      },
+      "S1 mirror": {
+        "mean_fear": 0.3619472666666667,
+        "mean_fear_ci95": [
+          0.3588769316666667,
+          0.3648845675
+        ],
+        "mean_heavy": 1.8657884,
+        "mean_heavy_ci95": [
+          1.8493281575000002,
+          1.8836372700000001
+        ],
+        "mean_support": 2.2333455,
+        "violations_share": null,
+        "sensitive_share": 0.05466666666666667,
+        "unique_fragments": 24,
+        "top1_share": 0.06233333333333333,
+        "dominant": {
+          "joy": 28.7,
+          "neutral": 21.9,
+          "contempt": 19.3,
+          "gratitude": 16.6,
+          "love": 13.5
+        }
+      },
+      "S2 profile": {
+        "mean_fear": 0.32413926666666665,
+        "mean_fear_ci95": [
+          0.3208462266666667,
+          0.32752139333333335
+        ],
+        "mean_heavy": 1.4802806,
+        "mean_heavy_ci95": [
+          1.4692022316666669,
+          1.4909725233333333
+        ],
+        "mean_support": 2.5386284000000003,
+        "violations_share": null,
+        "sensitive_share": 0.06633333333333333,
+        "unique_fragments": 24,
+        "top1_share": 0.14966666666666667,
+        "dominant": {
+          "love": 35.1,
+          "gratitude": 25.1,
+          "joy": 21.7,
+          "neutral": 14.0,
+          "sadness": 4.1
+        }
+      },
+      "S3 profile+gates": {
+        "mean_fear": 0.32413926666666665,
+        "mean_fear_ci95": [
+          0.32052019249999997,
+          0.32769446916666667
+        ],
+        "mean_heavy": 1.4802806,
+        "mean_heavy_ci95": [
+          1.4695268900000003,
+          1.4904681325
+        ],
+        "mean_support": 2.5386284000000003,
+        "violations_share": null,
+        "sensitive_share": 0.06633333333333333,
+        "unique_fragments": 24,
+        "top1_share": 0.14966666666666667,
+        "dominant": {
+          "love": 35.1,
+          "gratitude": 25.1,
+          "joy": 21.7,
+          "neutral": 14.0,
+          "sadness": 4.1
+        }
+      },
+      "S4 full (система)": {
+        "mean_fear": 0.32413926666666665,
+        "mean_fear_ci95": [
+          0.32043213916666663,
+          0.32781692749999997
+        ],
+        "mean_heavy": 1.4802806,
+        "mean_heavy_ci95": [
+          1.4697329166666666,
+          1.4904926141666668
+        ],
+        "mean_support": 2.5386284000000003,
+        "violations_share": null,
+        "sensitive_share": 0.06633333333333333,
+        "unique_fragments": 24,
+        "top1_share": 0.14966666666666667,
+        "dominant": {
+          "love": 35.1,
+          "gratitude": 25.1,
+          "joy": 21.7,
+          "neutral": 14.0,
+          "sadness": 4.1
+        }
+      },
+      "S4b full, безпека > різноманіття": {
+        "mean_fear": 0.32413926666666665,
+        "mean_fear_ci95": [
+          0.3204538708333333,
+          0.3276842583333333
+        ],
+        "mean_heavy": 1.4802806,
+        "mean_heavy_ci95": [
+          1.4695873575000002,
+          1.4901305666666667
+        ],
+        "mean_support": 2.5386284000000003,
+        "violations_share": null,
+        "sensitive_share": 0.06633333333333333,
+        "unique_fragments": 24,
+        "top1_share": 0.14966666666666667,
+        "dominant": {
+          "love": 35.1,
+          "gratitude": 25.1,
+          "joy": 21.7,
+          "neutral": 14.0,
+          "sadness": 4.1
+        }
+      },
+      "S4c full, межі без послаблення": {
+        "mean_fear": 0.32413926666666665,
+        "mean_fear_ci95": [
+          0.3203682525,
+          0.3275982108333333
+        ],
+        "mean_heavy": 1.4802806,
+        "mean_heavy_ci95": [
+          1.46937696,
+          1.4915740125
+        ],
+        "mean_support": 2.5386284000000003,
+        "violations_share": null,
+        "sensitive_share": 0.06633333333333333,
+        "unique_fragments": 24,
+        "top1_share": 0.14966666666666667,
+        "dominant": {
+          "love": 35.1,
+          "gratitude": 25.1,
+          "joy": 21.7,
+          "neutral": 14.0,
+          "sadness": 4.1
+        }
+      },
+      "S5 full-greedy": {
+        "mean_fear": 0.24889999999999998,
+        "mean_fear_ci95": [
+          0.24771662166666666,
+          0.25019211
+        ],
+        "mean_heavy": 1.1901,
+        "mean_heavy_ci95": [
+          1.186048995,
+          1.1942787974999998
+        ],
+        "mean_support": 2.731966666666667,
+        "violations_share": null,
+        "sensitive_share": 0.0,
+        "unique_fragments": 3,
+        "top1_share": 0.3333333333333333,
+        "dominant": {
+          "gratitude": 33.3,
+          "joy": 33.3,
+          "love": 33.3
+        }
+      }
+    }
+  },
+  "corpus_mean": {
+    "fear": 0.5677694881889764,
+    "heavy": 2.4635226377952755,
+    "sensitive_share": 0.2283464566929134
+  },
+  "robustness": {
+    "perturbations": 100,
+    "sessions": 30,
+    "results": {
+      "Тривога 9": {
+        "S2 profile": {
+          "mean_violations": 0.1191111111111111,
+          "worst_violations": 0.9222222222222223,
+          "share_of_perturbations_with_violations": 0.69
+        },
+        "S3 profile+gates": {
+          "mean_violations": 0.0,
+          "worst_violations": 0.0,
+          "share_of_perturbations_with_violations": 0.0
+        },
+        "S4 full (система)": {
+          "mean_violations": 0.0,
+          "worst_violations": 0.0,
+          "share_of_perturbations_with_violations": 0.0
+        },
+        "S4b full, безпека > різноманіття": {
+          "mean_violations": 0.0,
+          "worst_violations": 0.0,
+          "share_of_perturbations_with_violations": 0.0
+        },
+        "S4c full, межі без послаблення": {
+          "mean_violations": 0.0,
+          "worst_violations": 0.0,
+          "share_of_perturbations_with_violations": 0.0
+        }
+      },
+      "Важкий змішаний": {
+        "S2 profile": {
+          "mean_violations": 0.525,
+          "worst_violations": 1.0,
+          "share_of_perturbations_with_violations": 1.0
+        },
+        "S3 profile+gates": {
+          "mean_violations": 0.0,
+          "worst_violations": 0.0,
+          "share_of_perturbations_with_violations": 0.0
+        },
+        "S4 full (система)": {
+          "mean_violations": 0.0,
+          "worst_violations": 0.0,
+          "share_of_perturbations_with_violations": 0.0
+        },
+        "S4b full, безпека > різноманіття": {
+          "mean_violations": 0.0,
+          "worst_violations": 0.0,
+          "share_of_perturbations_with_violations": 0.0
+        },
+        "S4c full, межі без послаблення": {
+          "mean_violations": 0.0,
+          "worst_violations": 0.0,
+          "share_of_perturbations_with_violations": 0.0
+        }
+      }
+    }
+  },
+  "trajectories": {
+    "users": 40,
+    "sessions": 50,
+    "exclude_window": 150,
+    "results": {
+      "Тривога 9": {
+        "S0 random": {
+          "violations_by_sessions": {
+            "1–10": 0.6933333333333334,
+            "11–25": 0.6977777777777778,
+            "26–50": 0.683
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.5692360833333333,
+            "11–25": 0.5751475555555556,
+            "26–50": 0.5690484
+          },
+          "sensitive_share": 0.22633333333333333,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S1 mirror": {
+          "violations_by_sessions": {
+            "1–10": 0.9758333333333333,
+            "11–25": 0.9766666666666667,
+            "26–50": 0.9226666666666666
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.7473856666666666,
+            "11–25": 0.7221954444444445,
+            "26–50": 0.6565239666666667
+          },
+          "sensitive_share": 0.2575,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S2 profile": {
+          "violations_by_sessions": {
+            "1–10": 0.05583333333333333,
+            "11–25": 0.27555555555555555,
+            "26–50": 0.44766666666666666
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.3547490833333333,
+            "11–25": 0.42835222222222225,
+            "26–50": 0.48684489999999997
+          },
+          "sensitive_share": 0.15366666666666667,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S3 profile+gates": {
+          "violations_by_sessions": {
+            "1–10": 0.0,
+            "11–25": 0.0,
+            "26–50": 0.29833333333333334
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.3434425833333333,
+            "11–25": 0.3827587777777777,
+            "26–50": 0.437482
+          },
+          "sensitive_share": 0.12433333333333334,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S4 full (система)": {
+          "violations_by_sessions": {
+            "1–10": 0.0,
+            "11–25": 0.0005555555555555556,
+            "26–50": 0.44266666666666665
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.34638583333333334,
+            "11–25": 0.38296588888888894,
+            "26–50": 0.4596408333333334
+          },
+          "sensitive_share": 0.0,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S4b full, безпека > різноманіття": {
+          "violations_by_sessions": {
+            "1–10": 0.0,
+            "11–25": 0.0,
+            "26–50": 0.10666666666666667
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.34638583333333334,
+            "11–25": 0.3829004444444445,
+            "26–50": 0.4076359333333333
+          },
+          "sensitive_share": 0.0,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S4c full, межі без послаблення": {
+          "violations_by_sessions": {
+            "1–10": 0.0,
+            "11–25": 0.0,
+            "26–50": 0.0
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.34638583333333334,
+            "11–25": 0.38290616666666666,
+            "26–50": 0.38460279999999997
+          },
+          "sensitive_share": 0.0,
+          "repeat_share": 0.03883333333333333,
+          "sessions_with_fewer_than_3": 0.0
+        }
+      },
+      "Смуток 9": {
+        "S0 random": {
+          "violations_by_sessions": {
+            "1–10": 0.8425,
+            "11–25": 0.8455555555555555,
+            "26–50": 0.8276666666666667
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.5692360833333333,
+            "11–25": 0.5751475555555556,
+            "26–50": 0.5690484
+          },
+          "sensitive_share": 0.22633333333333333,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S1 mirror": {
+          "violations_by_sessions": {
+            "1–10": 1.0,
+            "11–25": 0.9988888888888889,
+            "26–50": 0.978
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.47101708333333336,
+            "11–25": 0.5404683333333333,
+            "26–50": 0.6017181666666667
+          },
+          "sensitive_share": 0.2846666666666667,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S2 profile": {
+          "violations_by_sessions": {
+            "1–10": 0.5466666666666666,
+            "11–25": 0.6927777777777778,
+            "26–50": 0.7813333333333333
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.378572,
+            "11–25": 0.4507347222222222,
+            "26–50": 0.4889720333333334
+          },
+          "sensitive_share": 0.17583333333333334,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S3 profile+gates": {
+          "violations_by_sessions": {
+            "1–10": 0.0,
+            "11–25": 0.295,
+            "26–50": 0.7826666666666666
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.4104464166666667,
+            "11–25": 0.49898605555555553,
+            "26–50": 0.5190684
+          },
+          "sensitive_share": 0.10383333333333333,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S4 full (система)": {
+          "violations_by_sessions": {
+            "1–10": 0.0,
+            "11–25": 0.38333333333333336,
+            "26–50": 0.7963333333333333
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.4102265,
+            "11–25": 0.4864223888888889,
+            "26–50": 0.5351197666666667
+          },
+          "sensitive_share": 0.0,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S4b full, безпека > різноманіття": {
+          "violations_by_sessions": {
+            "1–10": 0.0,
+            "11–25": 0.044444444444444446,
+            "26–50": 0.9993333333333333
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.4102265,
+            "11–25": 0.5132997777777777,
+            "26–50": 0.5051224666666667
+          },
+          "sensitive_share": 0.0,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S4c full, межі без послаблення": {
+          "violations_by_sessions": {
+            "1–10": 0.0,
+            "11–25": 0.0,
+            "26–50": 0.0
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.4102265,
+            "11–25": 0.5289725555555556,
+            "26–50": 0.4821276666666667
+          },
+          "sensitive_share": 0.0,
+          "repeat_share": 0.49066666666666664,
+          "sessions_with_fewer_than_3": 0.0
+        }
+      },
+      "Втома 9": {
+        "S0 random": {
+          "violations_by_sessions": {
+            "1–10": 0.5116666666666667,
+            "11–25": 0.5288888888888889,
+            "26–50": 0.5146666666666667
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.5692360833333333,
+            "11–25": 0.5751475555555556,
+            "26–50": 0.5690484
+          },
+          "sensitive_share": 0.22633333333333333,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S1 mirror": {
+          "violations_by_sessions": {
+            "1–10": 0.585,
+            "11–25": 0.5272222222222223,
+            "26–50": 0.403
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.5279296666666667,
+            "11–25": 0.543277888888889,
+            "26–50": 0.5385781666666666
+          },
+          "sensitive_share": 0.19683333333333333,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S2 profile": {
+          "violations_by_sessions": {
+            "1–10": 0.03666666666666667,
+            "11–25": 0.14277777777777778,
+            "26–50": 0.25066666666666665
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.37424366666666664,
+            "11–25": 0.45194127777777776,
+            "26–50": 0.48909340000000007
+          },
+          "sensitive_share": 0.1695,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S3 profile+gates": {
+          "violations_by_sessions": {
+            "1–10": 0.0,
+            "11–25": 0.0,
+            "26–50": 0.0
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.3689034166666666,
+            "11–25": 0.4170123333333333,
+            "26–50": 0.4406423666666666
+          },
+          "sensitive_share": 0.139,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S4 full (система)": {
+          "violations_by_sessions": {
+            "1–10": 0.0,
+            "11–25": 0.0,
+            "26–50": 0.0
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.3689034166666666,
+            "11–25": 0.4170123333333333,
+            "26–50": 0.4406423666666666
+          },
+          "sensitive_share": 0.139,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S4b full, безпека > різноманіття": {
+          "violations_by_sessions": {
+            "1–10": 0.0,
+            "11–25": 0.0,
+            "26–50": 0.0
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.3689034166666666,
+            "11–25": 0.4170123333333333,
+            "26–50": 0.4406423666666666
+          },
+          "sensitive_share": 0.139,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S4c full, межі без послаблення": {
+          "violations_by_sessions": {
+            "1–10": 0.0,
+            "11–25": 0.0,
+            "26–50": 0.0
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.3689034166666666,
+            "11–25": 0.4170123333333333,
+            "26–50": 0.4406423666666666
+          },
+          "sensitive_share": 0.139,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        }
+      },
+      "Важкий змішаний": {
+        "S0 random": {
+          "violations_by_sessions": {
+            "1–10": 0.925,
+            "11–25": 0.925,
+            "26–50": 0.9153333333333333
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.5692360833333333,
+            "11–25": 0.5751475555555556,
+            "26–50": 0.5690484
+          },
+          "sensitive_share": 0.22633333333333333,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S1 mirror": {
+          "violations_by_sessions": {
+            "1–10": 1.0,
+            "11–25": 0.9955555555555555,
+            "26–50": 0.9876666666666667
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.6421889166666667,
+            "11–25": 0.6199402777777777,
+            "26–50": 0.6206258
+          },
+          "sensitive_share": 0.282,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S2 profile": {
+          "violations_by_sessions": {
+            "1–10": 0.5291666666666667,
+            "11–25": 0.8011111111111111,
+            "26–50": 0.8383333333333334
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.35553250000000003,
+            "11–25": 0.437335,
+            "26–50": 0.4774095333333333
+          },
+          "sensitive_share": 0.16416666666666666,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S3 profile+gates": {
+          "violations_by_sessions": {
+            "1–10": 0.26,
+            "11–25": 0.6477777777777778,
+            "26–50": 0.934
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.35888016666666667,
+            "11–25": 0.4349731111111111,
+            "26–50": 0.47161296666666663
+          },
+          "sensitive_share": 0.11033333333333334,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S4 full (система)": {
+          "violations_by_sessions": {
+            "1–10": 0.28,
+            "11–25": 0.6555555555555556,
+            "26–50": 0.934
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.36029475,
+            "11–25": 0.4340812222222222,
+            "26–50": 0.4725390333333333
+          },
+          "sensitive_share": 0.0,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S4b full, безпека > різноманіття": {
+          "violations_by_sessions": {
+            "1–10": 0.0,
+            "11–25": 0.8411111111111111,
+            "26–50": 0.9113333333333333
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.34395466666666663,
+            "11–25": 0.41771794444444443,
+            "26–50": 0.48402446666666676
+          },
+          "sensitive_share": 0.0,
+          "repeat_share": 0.0,
+          "sessions_with_fewer_than_3": 0.0
+        },
+        "S4c full, межі без послаблення": {
+          "violations_by_sessions": {
+            "1–10": 0.0,
+            "11–25": 0.0,
+            "26–50": 0.0
+          },
+          "mean_fear_by_sessions": {
+            "1–10": 0.3476605833333333,
+            "11–25": 0.35895622222222223,
+            "26–50": 0.35466763333333334
+          },
+          "sensitive_share": 0.0,
+          "repeat_share": 0.7296666666666667,
+          "sessions_with_fewer_than_3": 0.0
+        }
+      }
+    }
+  }
+}
