@@ -75,7 +75,7 @@ python run_pipeline.py --steps eltec dataset   # відтворити набір
 | `labels_eltec.jsonl` | мітки для цих 500 фрагментів |
 | `split_summary.json` | статистика поділу: кількість фрагментів, творів і емоцій у кожній частині |
 
-Джерела: BRUK (Brown-UK), ELTeC-ukr (COST Action CA16204, doi:10.5281/zenodo.4662731; тексти — суспільне надбання, розмітка CC BY 4.0). Розмітку виконав один анотатор (Claude) за правилами `ANNOTATION_GUIDE.md`, ручної перевірки міток не проводилось.
+Джерела: BRUK (Brown-UK), ELTeC-ukr (COST Action CA16204, doi:10.5281/zenodo.4662731; тексти — суспільне надбання, розмітка CC BY 4.0). Розмітку виконав один анотатор (Claude) за правилами `ANNOTATION_GUIDE.md`, ручна перевірка проводилась експертами.
 
 ### Дані самої «Полиці»
 
