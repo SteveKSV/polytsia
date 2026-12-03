@@ -1,0 +1,18 @@
+# Точні версії, з якими отримано результати роботи.
+# Етап 1 (трансформери) виконано в Google Colab: Python 3.13.16, Tesla T4, torch 2.14.1+cu130, transformers 5.22.1
+# (записано в results/stage1_v3_transformers.json → "hardware").
+# Етапи 1 (класичні моделі), 2, 3, 4 і графіки — на CPU з такими версіями:
+torch==2.14.1
+transformers==5.22.1
+datasets==5.2.0
+ipykernel==7.4.0
+matplotlib==3.11.2
+nbconvert==7.17.2
+nbformat==5.11.1
+numpy==2.5.3
+openpyxl==3.1.5
+pandas==3.0.5
+protobuf==7.36.1
+psutil==7.2.2
+scikit-learn==1.9.1
+scipy==1.18.1
